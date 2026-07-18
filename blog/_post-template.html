@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<!--
+  ═══════════════════════════════════════════════════════════════
+  BLOG POST TEMPLATE — how to publish a new post:
+
+  1. Copy this file to blog/YYYY-MM-DD-your-slug.html
+  2. Replace every {{PLACEHOLDER}} below
+  3. Add a post card to blog.html (newest first — see the comment
+     in that file) and update the "Latest Posts" card on index.html
+  4. Add an <item> to feed.xml and a <url> to sitemap.xml
+  5. Delete this comment block if you like
+  ═══════════════════════════════════════════════════════════════
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{POST_TITLE}} — Rayen Dhahri</title>
+  <meta name="description" content="{{POST_EXCERPT}}">
+  <link rel="canonical" href="https://rayendhahri.com/blog/{{POST_FILENAME}}.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{POST_TITLE}} — Rayen Dhahri">
+  <meta property="og:description" content="{{POST_EXCERPT}}">
+  <meta property="og:url" content="https://rayendhahri.com/blog/{{POST_FILENAME}}.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+  <div class="page-loader"><div class="loader-ring"></div></div>
+  <canvas id="particles-canvas"></canvas>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="nav-logo"><span class="logo-accent">R</span>ayen<span class="logo-dot"></span></a>
+      <div class="nav-toggle"><span></span><span></span><span></span></div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../projects.html">Projects</a></li>
+        <li><a href="../publications.html">Publications</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+        <li><a href="../cv.html">CV</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="main-content">
+    <article>
+      <header class="post-header">
+        <div class="container">
+          <p class="post-meta">
+            <span>{{POST_DATE, e.g. Mar 15, 2026}}</span> &nbsp;·&nbsp;
+            <span>{{tag-1, tag-2}}</span>
+          </p>
+          <h1 class="post-title">{{POST_TITLE}}</h1>
+          <p class="section-subtitle" style="text-align:center; margin: 0 auto;">{{POST_SUBTITLE — one line}}</p>
+          <div class="anime-line" style="margin: 1.5rem auto;"></div>
+        </div>
+      </header>
+
+      <div class="container">
+        <div class="post-content">
+          <p>{{Opening paragraph — hook the reader with the problem or result.}}</p>
+
+          <h2>{{Section heading}}</h2>
+          <p>{{Body text. Use <code>inline code</code> for identifiers.}}</p>
+
+          <pre><code>{{# code blocks look like this
+def example():
+    return "hello"}}</code></pre>
+
+          <blockquote>
+            {{Optional pull quote or key takeaway.}}
+          </blockquote>
+
+          <h2>{{Another section}}</h2>
+          <ul>
+            <li>{{Bullet point}}</li>
+            <li>{{Bullet point}}</li>
+          </ul>
+
+          <p>{{Closing paragraph — summary and what's next.}}</p>
+
+          <p>— Rayen</p>
+        </div>
+
+        <div class="post-footer-nav">
+          <a href="../blog.html" class="btn btn-outline btn-sm">← All Posts</a>
+          <a href="../feed.xml" class="btn btn-outline btn-sm">Subscribe via RSS</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-text">© 2026 Rayen Dhahri · Machine Learning Research Scientist · Munich</p>
+        <div class="footer-links">
+          <a href="https://github.com/Heatdh" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com/in/rayen-dh" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:rayendhahri@gmail.com">Email</a>
+          <a href="../feed.xml">RSS</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
