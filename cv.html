@@ -3,378 +3,90 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#fffaf1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
   <script>(function(){var t=null;try{t=localStorage.getItem('theme');}catch(e){}if(t!=='light'&&t!=='dark'){t='light';}document.documentElement.setAttribute('data-theme',t);})();</script>
-  <title>CV & Experience | Rayen Dhahri</title>
-  <meta name="description" content="Rayen Dhahri’s research and industry experience, education, technical skills, academic service, and certifications.">
+  <title>CV · Rayen Dhahri</title>
+  <meta name="description" content="Curriculum vitae of Rayen Dhahri: research and industry experience, education, publications, service and skills.">
   <meta name="author" content="Rayen Dhahri">
   <link rel="canonical" href="https://rayendhahri.com/cv.html">
-
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="CV & Experience | Rayen Dhahri">
-  <meta property="og:description" content="Rayen Dhahri’s research and industry experience, education, technical skills, academic service, and certifications.">
+  <meta property="og:title" content="CV · Rayen Dhahri">
+  <meta property="og:description" content="Curriculum vitae of Rayen Dhahri: research and industry experience, education, publications, service and skills.">
   <meta property="og:url" content="https://rayendhahri.com/cv.html">
   <meta name="twitter:card" content="summary">
-
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/research.css">
-  <link rel="stylesheet" href="css/atmosphere.css">
-
-  <!-- Feeds -->
-  <link rel="alternate" type="application/rss+xml" title="Rayen Dhahri — Blog" href="https://rayendhahri.com/feed.xml">
-
-  <!-- Favicon -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="alternate" type="application/rss+xml" title="Rayen Dhahri — Notes" href="https://rayendhahri.com/feed.xml">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png?v=four-star">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=four-star">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png?v=four-star">
-  <noscript><style>.page-loader{display:none!important}.reveal,.stagger-children>*{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-  <!-- Navigation -->
-  <nav class="navbar">
-    <div class="nav-container">
-      <a href="index.html" class="nav-logo">Rayen Dhahri<span class="logo-dot"></span></a>
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="nav-name"><svg class="nav-mark" width="24" height="24" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16.0" cy="16.0" r="14.25" fill="none" stroke="currentColor" stroke-width="1.25"/><g fill="currentColor" opacity=".28"><circle cx="8.5" cy="8.5" r="0.9"/><circle cx="8.5" cy="13.5" r="0.9"/><circle cx="8.5" cy="18.5" r="0.9"/><circle cx="8.5" cy="23.5" r="0.9"/><circle cx="13.5" cy="8.5" r="0.9"/><circle cx="13.5" cy="23.5" r="0.9"/><circle cx="18.5" cy="8.5" r="0.9"/><circle cx="18.5" cy="23.5" r="0.9"/><circle cx="23.5" cy="8.5" r="0.9"/><circle cx="23.5" cy="13.5" r="0.9"/><circle cx="23.5" cy="18.5" r="0.9"/><circle cx="23.5" cy="23.5" r="0.9"/></g><g fill="#f08a24"><circle cx="13.5" cy="13.5" r="2.1"/><circle cx="13.5" cy="18.5" r="2.1"/><circle cx="18.5" cy="13.5" r="2.1"/><circle cx="18.5" cy="18.5" r="2.1"/></g></svg><span>Rayen Dhahri</span></a>
+    <nav aria-label="Primary">
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
+        <li><a href="publications.html">Publications</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="projects.html">Projects</a></li>
-        <li><a href="publications.html">Research</a></li>
         <li><a href="blog.html">Notes</a></li>
-        <li><a href="cv.html" class="active" aria-current="page">CV</a></li>
+        <li><a href="cv.html" aria-current="page">CV</a></li>
       </ul>
-      <div class="nav-right">
-        <button class="theme-toggle" type="button" aria-label="Switch between dark and light mode">
-          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
-      </div>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch between dark and light mode"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="icon-btn nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
-  </nav>
+  </div>
+</header>
 
-<main class="main-content" id="main">
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <p class="label">Curriculum vitae</p>
+    <h1>Experience &amp; education</h1>
+    <p class="lede">Building efficient machine learning systems across research labs and industry since 2020.</p>
+    <div class="cv-tools"><button type="button" class="chip chip-primary" id="print-cv">Print / save as PDF</button><a class="chip" href="publications.html">Publications <span aria-hidden="true">↗</span></a></div>
+  </div>
+</section>
 
-    <section class="page-hero">
-      <div class="container">
-        <div class="section-header reveal">
-          <p class="section-label">Curriculum Vitae</p>
-          <h1 class="section-title">Experience & Education</h1>
-          <p class="section-subtitle">Building efficient machine learning systems across research labs and industry since 2020.</p>
-          <div class="anime-line"></div>
-        </div>
-      </div>
-    </section><div class="container cv-actions"><button type="button" class="btn btn-outline btn-sm" id="print-cv">Print / save as PDF</button><a class="text-link" href="publications.html">Publications ↗</a></div>
+<section>
+  <div class="wrap">
+    <div class="cv-block"><h2>Experience</h2><ol class="entries timeline"><li class="entry"><h3>Machine Learning Research Scientist</h3><time>Jan 2025 – now</time><p class="org">ZEISS Corporate Research, Munich</p><ul><li>Generative AI and computer vision for real-time edge and cloud applications</li><li>Optimizing and deploying foundation models (SAM, CLIP, ViT, DINO, DepthAnything, YOLO, DETR) and LLMs (Mistral, Phi, LLaMA, DeepSeek) for NPU and accelerator inference</li><li>NPU-first quantization (PTQ/QAT, mixed precision), distillation, pruning and kernel-level optimization on Jetson, Hailo, Rockchip, MemryX, SiMa and Axelera</li><li>First author of <a href="publications.html#quant-trim">Quant-Trim</a> (EurIPS 2025 workshop) on cross-platform low-bit deployment</li><li>Writing project proposals and roadmaps; leading projects from concept to handover; filing IP on hardware-specific compression</li></ul></li><li class="entry"><h3>Independent Researcher</h3><time>Jan 2025 – now</time><p class="org">INSAIT / ETH Zurich research ecosystem</p><ul><li>Research on efficient learning and the optimization of complex model architectures</li><li>Collaborating with ETH Zurich, Google and the Swiss Center for Electronics and Microtechnology on EU-funded projects</li><li>First author of <a href="publications.html#physdnet">PhysDNet</a> (NeurIPS 2026, main track): physics-guided multimodal dehazing for low-power NPUs</li></ul></li><li class="entry"><h3>Research Assistant</h3><time>Jul 2024 – Dec 2024</time><p class="org">CARIAD (Volkswagen Group), Munich</p><ul><li>Instance and semantic segmentation for vehicle perception, evaluated on public benchmarks</li><li>Coordinated cross-functional teams to translate research into automotive applications</li></ul></li><li class="entry"><h3>Research Assistant</h3><time>Mar 2023 – Jun 2024</time><p class="org">BMI Lab, ETH Zurich (remote)</p><ul><li>Compression techniques across tasks, including LLMs</li><li>Master’s thesis published at NeurIPS 2024 as <a href="publications.html#shaving-weights">Shaving Weights with Occam’s Razor</a> (grade 1.0)</li><li>Initiated a neural architecture search project for efficient model design</li></ul></li><li class="entry"><h3>Machine Learning Engineer (part-time)</h3><time>Oct 2023 – Mar 2024</time><p class="org">BMW, Munich</p><ul><li>Optimized neural networks for resource-constrained automotive ECUs</li><li>Built a deployment framework around ONNX, TFLite and Apache TVM</li><li>Perception, sensor fusion, key localization and child-presence detection</li></ul></li><li class="entry"><h3>Research ML Engineer (part-time)</h3><time>Mar 2023 – Aug 2023</time><p class="org">Huawei Munich Research Center</p><ul><li>Reinforcement learning and LLM-based task assignment for robot fleets</li><li>Compressed and accelerated models for edge inference and tracking</li></ul></li><li class="entry"><h3>Research Assistant</h3><time>Sep 2022 – Feb 2023</time><p class="org">IVRL Lab, EPFL, Lausanne</p><ul><li>Improved saliency prediction through targeted image manipulation and augmentation</li><li>Trained networks on generated datasets accounting for gaze-retargeting potential</li></ul></li><li class="entry"><h3>Research Intern, Machine Learning</h3><time>Apr 2022 – Sep 2022</time><p class="org">Intel, Munich</p><ul><li>Sparsification and quantization strategies for high-sparsity regimes</li><li>4× memory reduction and up to 7× speed-up on ResNets and ViTs</li></ul></li><li class="entry"><h3>Software Engineer, ML (part-time)</h3><time>Nov 2020 – Feb 2023</time><p class="org">Infineon Technologies, Munich</p><ul><li>AI pipelines for microchip testing, leakage detection and automated data analysis</li><li>Efficient autoencoders for anomaly detection in hardware diagnostics</li></ul></li><li class="entry"><h3>Teaching Assistant</h3><time>Apr 2021 – Aug 2021</time><p class="org">TUM, Chair of Algorithms and Complexity</p><ul><li>Tutorials on algorithms and data structures</li></ul></li><li class="entry"><h3>Research Intern, Compilers / RISC-V</h3><time>Nov 2020 – Jan 2021</time><p class="org">TUM, Chair of Electronic Design Automation</p><ul><li>Contributed an ELF loader and memory-layout management to the ETISS instruction set simulator</li></ul></li></ol></div>
+    <div class="cv-block"><h2>Education</h2><ol class="entries timeline"><li class="entry"><h3>MSc Robotics, Cognition, Intelligence</h3><time>Oct 2021 – Dec 2023</time><p class="org">Technical University of Munich</p><ul><li>Machine learning, computer vision and autonomous systems; over 150 ECTS</li></ul></li><li class="entry"><h3>Visiting Research Student (MSc)</h3><time>Sep 2022 – Feb 2023</time><p class="org">EPFL, Lausanne</p><ul><li>Saliency prediction research at the IVRL Lab; additional 30 ECTS</li></ul></li><li class="entry"><h3>BSc Electrical Engineering &amp; IT</h3><time>Oct 2018 – Sep 2021</time><p class="org">Technical University of Munich</p><ul><li>Thesis: Evaluation of the TVM LLVM backend for TinyML on RISC-V platforms</li></ul></li></ol></div>
+    <div class="cv-block"><h2>Publications</h2><ol class="entries"><li class="entry"><h3><a href="publications.html#physdnet">PhysDNet: Physics-Driven Gradient Amplification for Real-Time Image Dehazing</a></h3><time>NeurIPS 2026</time><p class="org"><strong>Rayen Dhahri</strong>, Lei Sun, Victor Javier Kartsch Morinigo, Alice Pagnoux, Luca Benini, Danda Pani Paudel, Luc Van Gool</p></li><li class="entry"><h3><a href="publications.html#quant-trim">Quant-Trim in Practice: Improved Cross-Platform Low-Bit Deployment on Edge NPUs</a></h3><time>EurIPS 2025</time><p class="org"><strong>Rayen Dhahri</strong>, Steffen Urban</p></li><li class="entry"><h3><a href="publications.html#shaving-weights">Shaving Weights with Occam’s Razor: Bayesian Sparsification for Neural Networks Using the Marginal Likelihood</a></h3><time>NeurIPS 2024</time><p class="org"><strong>Rayen Dhahri</strong>, Alexander Immer, Bertrand Charpentier, Stephan Günnemann, Vincent Fortuin</p></li><li class="entry"><h3><a href="publications.html#earlier-work">From Judgement’s Premises Towards Key Points</a></h3><time>arXiv 2022</time><p class="org">Oren Sultan, <strong>Rayen Dhahri</strong>, Yauheni Mardan, Tobias Eder, Georg Groh</p></li></ol></div>
+    <div class="cv-block"><h2>Service</h2><ol class="entries"><li class="entry"><h3>Scientific reviewer</h3><time>2025 – now</time><p class="org">NeurIPS, ICML, ICLR, AAMAS, JAIR</p><ul><li>NeurIPS 2026 Top Reviewer</li><li>Probabilistic inference, compression, efficient AI, computer vision and LLMs</li></ul></li></ol></div>
+    <div class="cv-block"><h2>Skills</h2><dl class="skills"><div><dt>Programming</dt><dd>Python, C++, C, CUDA, R, MATLAB, Java, VHDL, SQL</dd></div><div><dt>ML frameworks &amp; tools</dt><dd>PyTorch, TensorFlow, vLLM, torchao, Docker, Kubernetes, Git, Linux</dd></div><div><dt>Deployment &amp; compilers</dt><dd>TensorRT, TensorRT-LLM, ONNX, Apache TVM, LLVM, TFLite, GStreamer</dd></div><div><dt>Expertise</dt><dd>Quantization, sparsification, Bayesian ML, computer vision, LLMs, edge AI, NAS, RL</dd></div><div><dt>Cloud &amp; data</dt><dd>AWS, Azure, CI/CD, data analytics</dd></div><div><dt>Languages</dt><dd>Arabic (native), French (native), English (fluent), German (fluent)</dd></div></dl></div>
+    <div class="cv-block"><h2>Certifications</h2><ol class="entries">
+      <li class="entry"><h3>NVIDIA Certified Professional, Generative AI &amp; LLMs</h3><time>NVIDIA</time><p class="org"><a href="https://www.credly.com/users/rayen-dhahri/" target="_blank" rel="noopener">Verify on Credly</a></p></li>
+      <li class="entry"><h3>McKinsey Forward</h3><time>McKinsey</time><p class="org"><a href="https://www.credly.com/users/rayen-dhahri/" target="_blank" rel="noopener">Verify on Credly</a></p></li>
+    </ol></div>
+  </div>
+</section>
 
-    <!-- Experience -->
-    <section class="section" style="padding-top: 0;">
-      <div class="container">
-        <h2 class="section-title" style="font-size: 1.75rem; margin-bottom: 2.5rem;">
-          <span class="text-gradient">Experience</span>
-        </h2>
-        <div class="timeline reveal">
-
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Jan 2025 — Present</p>
-            <h3 class="timeline-role">Machine Learning Research Scientist</h3>
-            <p class="timeline-company">Zeiss, Munich, Germany</p>
-            <ul class="timeline-desc">
-              <li>Spearheading generative AI and computer vision solutions for real-time edge and cloud applications</li>
-              <li>Optimizing and deploying foundation models (SAM, CLIP, ViT, DINO, DepthAnything, YOLO, DETR) and LLMs (Mistral, Phi, LLaMA, DeepSeek) for NPU/accelerator inference</li>
-              <li>NPU-first quantization (PTQ/QAT, mixed precision), distillation, pruning, and kernel-level optimization on platforms such as Jetson, Hailo, Rockchip, Memryx, Sima, and Axelera</li>
-              <li>First author of Quant-Trim (EurIPS 2025 workshop), on cross-platform low-bit deployment</li>
-              <li>Authoring project proposals and roadmaps; leading projects from concept to handover</li>
-              <li>Publishing at academic conferences and filing IP on hardware-specific compression techniques</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Jan 2025 — Present</p>
-            <h3 class="timeline-role">Independent Researcher</h3>
-            <p class="timeline-company">INSAIT / ETH Zurich research ecosystem</p>
-            <ul class="timeline-desc">
-              <li>Independent research on efficient AI methodologies and optimization of complex model architectures</li>
-              <li>Collaborating with ETH Zurich, Google, and the Swiss Center for Electronics and Microtechnology on EU-funded research projects</li>
-              <li>First author of PhysDNet (NeurIPS 2026, Main Track): physics-guided multimodal dehazing for low-power NPUs</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Jul 2024 — Dec 2024</p>
-            <h3 class="timeline-role">Research Assistant</h3>
-            <p class="timeline-company">CARIAD (Volkswagen Group), Munich, Germany</p>
-            <ul class="timeline-desc">
-              <li>Developed instance and semantic segmentation algorithms for vehicle perception</li>
-              <li>Achieved state-of-the-art performance on public dataset benchmarks</li>
-              <li>Coordinated cross-functional teams to translate research into automotive applications</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Mar 2023 — Jun 2024</p>
-            <h3 class="timeline-role">Research Assistant</h3>
-            <p class="timeline-company">BMI Lab, ETH Zurich (Remote)</p>
-            <ul class="timeline-desc">
-              <li>Researched state-of-the-art compression techniques across tasks, including LLMs</li>
-              <li>Published at NeurIPS 2024 on scalable Bayesian approaches to neural network sparsification (thesis grade: 1.0)</li>
-              <li>Initiated a neural architecture search project for efficient model design</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Oct 2023 — Mar 2024</p>
-            <h3 class="timeline-role">Machine Learning Engineer (Part-Time)</h3>
-            <p class="timeline-company">BMW, Munich, Germany</p>
-            <ul class="timeline-desc">
-              <li>Designed and deployed optimized neural networks for resource-constrained environments</li>
-              <li>Built a deployment framework around ONNX, TFLite, and Apache TVM</li>
-              <li>Enhanced perception, sensor fusion, key localization, and child-presence-detection features</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Mar 2023 — Aug 2023</p>
-            <h3 class="timeline-role">Research Machine Learning Engineer (Part-Time)</h3>
-            <p class="timeline-company">Huawei Munich Research Center, Germany</p>
-            <ul class="timeline-desc">
-              <li>Developed reinforcement learning and LLM-based solutions for task assignment in robotic fleets</li>
-              <li>Compressed and accelerated deep learning models for efficient edge inference and tracking</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Sep 2022 — Feb 2023</p>
-            <h3 class="timeline-role">Research Assistant</h3>
-            <p class="timeline-company">IVRL Lab, EPFL, Lausanne, Switzerland</p>
-            <ul class="timeline-desc">
-              <li>Improved saliency prediction networks through targeted image manipulation and augmentation</li>
-              <li>Trained networks on generated datasets accounting for gaze-retargeting potential</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Apr 2022 — Sep 2022</p>
-            <h3 class="timeline-role">Research Intern — Machine Learning</h3>
-            <p class="timeline-company">Intel, Munich, Germany</p>
-            <ul class="timeline-desc">
-              <li>Researched sparsification and quantization strategies achieving high-sparsity regimes</li>
-              <li>Delivered 4× memory reduction and up to 7× speedup on ResNets and ViTs</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Nov 2020 — Feb 2023</p>
-            <h3 class="timeline-role">Software Engineer (Part-Time) — Machine Learning</h3>
-            <p class="timeline-company">Infineon Technologies, Munich, Germany</p>
-            <ul class="timeline-desc">
-              <li>Built robust AI pipelines for microchip testing, leakage detection, and automated data analysis</li>
-              <li>Designed efficient autoencoders for anomaly detection in hardware diagnostics</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Apr 2021 — Aug 2021</p>
-            <h3 class="timeline-role">Teaching Assistant</h3>
-            <p class="timeline-company">TUM, Chair of Algorithms and Complexity</p>
-            <ul class="timeline-desc">
-              <li>Conducted tutorials on algorithms and data structures</li>
-            </ul>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <p class="timeline-date">Nov 2020 — Jan 2021</p>
-            <h3 class="timeline-role">Research Intern — Compilers / RISC-V</h3>
-            <p class="timeline-company">TUM, Chair of Electronic Design Automation</p>
-            <ul class="timeline-desc">
-              <li>Contributed to the ETISS Instruction Set Simulator</li>
-              <li>Implemented an ELF loader and managed memory layout</li>
-            </ul>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Education -->
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title reveal" style="font-size: 1.75rem; margin-bottom: 1rem;">
-          <span class="text-gradient">Education</span>
-        </h2>
-        <div class="education-grid stagger-children">
-          <div class="glass-card edu-card">
-            <h3 class="edu-degree">MSc in Robotics, Cognition, Intelligence</h3>
-            <p class="edu-school">Technical University of Munich, Germany</p>
-            <p class="edu-detail">Oct 2021 — Dec 2023 · Graduated with over 150 ECTS, emphasizing machine learning, computer vision, and autonomous systems</p>
-          </div>
-          <div class="glass-card edu-card">
-            <h3 class="edu-degree">MSc Visiting Research Student</h3>
-            <p class="edu-school">EPFL, Lausanne, Switzerland</p>
-            <p class="edu-detail">Sep 2022 — Feb 2023 · Research on saliency prediction at the IVRL Lab; earned an additional 30 ECTS</p>
-          </div>
-          <div class="glass-card edu-card">
-            <h3 class="edu-degree">BSc in Electrical Engineering & IT</h3>
-            <p class="edu-school">Technical University of Munich, Germany</p>
-            <p class="edu-detail">Oct 2018 — Sep 2021 · Thesis: Evaluation of the TVM LLVM backend for TinyML on RISC-V platforms</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Academic Service -->
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title reveal" style="font-size: 1.75rem; margin-bottom: 1.5rem;">
-          <span class="text-gradient">Academic Service</span>
-        </h2>
-        <div class="glass-card reveal" style="padding: 2rem;">
-          <h3 class="timeline-role" style="margin-bottom: 0.25rem;">Scientific Reviewer</h3>
-          <p class="timeline-date" style="margin-bottom: 0.75rem;">Jan 2025 — Present</p>
-          <ul class="timeline-desc">
-            <li>Reviewer for NeurIPS, ICML, ICLR, AAMAS, and JAIR</li>
-            <li>Areas: probabilistic inference, compression, efficient AI, computer vision, and LLMs</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title reveal" style="font-size: 1.75rem; margin-bottom: 1.5rem;">
-          <span class="text-gradient">Skills</span>
-        </h2>
-        <div class="skills-grid stagger-children">
-          <div class="glass-card skill-card">
-            <p class="skill-label">Programming</p>
-            <div class="skill-items">
-              <span class="skill-tag">Python</span>
-              <span class="skill-tag">C++</span>
-              <span class="skill-tag">C</span>
-              <span class="skill-tag">CUDA</span>
-              <span class="skill-tag">R</span>
-              <span class="skill-tag">Matlab</span>
-              <span class="skill-tag">Java</span>
-              <span class="skill-tag">VHDL</span>
-              <span class="skill-tag">SQL</span>
-            </div>
-          </div>
-          <div class="glass-card skill-card">
-            <p class="skill-label">ML Frameworks & Tools</p>
-            <div class="skill-items">
-              <span class="skill-tag">PyTorch</span>
-              <span class="skill-tag">TensorFlow</span>
-              <span class="skill-tag">vLLM</span>
-              <span class="skill-tag">Torchao</span>
-              <span class="skill-tag">Docker</span>
-              <span class="skill-tag">Kubernetes</span>
-              <span class="skill-tag">Git / Linux</span>
-            </div>
-          </div>
-          <div class="glass-card skill-card">
-            <p class="skill-label">Deployment & Compilers</p>
-            <div class="skill-items">
-              <span class="skill-tag">TensorRT</span>
-              <span class="skill-tag">TensorRT-LLM</span>
-              <span class="skill-tag">ONNX</span>
-              <span class="skill-tag">Apache TVM</span>
-              <span class="skill-tag">LLVM</span>
-              <span class="skill-tag">TFLite</span>
-              <span class="skill-tag">GStreamer</span>
-            </div>
-          </div>
-          <div class="glass-card skill-card">
-            <p class="skill-label">Expertise</p>
-            <div class="skill-items">
-              <span class="skill-tag">Quantization</span>
-              <span class="skill-tag">Sparsification</span>
-              <span class="skill-tag">Bayesian ML</span>
-              <span class="skill-tag">Computer Vision</span>
-              <span class="skill-tag">LLMs</span>
-              <span class="skill-tag">Edge AI</span>
-              <span class="skill-tag">NAS</span>
-              <span class="skill-tag">RL</span>
-            </div>
-          </div>
-          <div class="glass-card skill-card">
-            <p class="skill-label">Cloud & Data</p>
-            <div class="skill-items">
-              <span class="skill-tag">AWS</span>
-              <span class="skill-tag">Azure</span>
-              <span class="skill-tag">CI/CD</span>
-              <span class="skill-tag">Data Analytics</span>
-            </div>
-          </div>
-          <div class="glass-card skill-card">
-            <p class="skill-label">Languages</p>
-            <div class="skill-items">
-              <span class="skill-tag">Arabic (Native)</span>
-              <span class="skill-tag">French (Native)</span>
-              <span class="skill-tag">English (Fluent)</span>
-              <span class="skill-tag">German (Fluent)</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Certifications -->
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title reveal" style="font-size: 1.75rem; margin-bottom: 1.5rem;">
-          <span class="text-gradient">Certifications</span>
-        </h2>
-        <div class="credly-badges reveal">
-          <a href="https://www.credly.com/users/rayen-dhahri/" target="_blank" rel="noopener" class="credly-badge-link">
-            <div class="credly-badge">
-              <div class="credly-icon">
-                <svg viewBox="0 0 24 24" width="32" height="32" fill="#76b900"><path d="M12 2L1 7v10l11 5 11-5V7L12 2zm0 2.18l8 3.64v7.36l-8 3.64-8-3.64V7.82l8-3.64z"/><path d="M12 6l-6 2.73v6.54L12 18l6-2.73V8.73L12 6zm0 1.82l3.6 1.64L12 11.09l-3.6-1.63L12 7.82zM8 10.55l3 1.36v3.54l-3-1.36v-3.54zm8 0v3.54l-3 1.36v-3.54l3-1.36z"/></svg>
-              </div>
-              <div class="credly-info">
-                <span class="credly-title">NVIDIA Certified Professional — GenAI & LLMs</span>
-                <span class="credly-issuer">Verify on Credly →</span>
-              </div>
-            </div>
-          </a>
-          <a href="https://www.credly.com/users/rayen-dhahri/" target="_blank" rel="noopener" class="credly-badge-link">
-            <div class="credly-badge">
-              <div class="credly-icon" style="background: rgba(0, 102, 179, 0.1);">
-                <svg viewBox="0 0 24 24" width="32" height="32" fill="#0066b3"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
-              </div>
-              <div class="credly-info">
-                <span class="credly-title">McKinsey Forward</span>
-                <span class="credly-issuer" style="color: #0066b3;">Verify on Credly →</span>
-              </div>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
+<section class="contact">
+  <div class="wrap">
+    <div>
+      <p class="label">Contact</p>
+      <h2>Open to research collaboration on efficient and reliable machine learning.</h2>
+    </div>
+    <a class="btn" href="mailto:rayendhahri@gmail.com">rayendhahri@gmail.com</a>
+  </div>
+</section>
 </main>
-<footer class="footer"><div class="container"><div class="footer-content">
-  <p class="footer-text">© 2026 Rayen Dhahri · Research &amp; engineering · Munich</p>
-  <div class="footer-links"><a href="https://github.com/Heatdh" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/rayen-dh" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:rayendhahri@gmail.com">Email</a><a href="feed.xml">RSS</a></div>
-</div></div></footer>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>© 2026 Rayen Dhahri · Munich</p>
+    <nav aria-label="Elsewhere"><a href="https://scholar.google.com/scholar?q=Rayen+Dhahri" target="_blank" rel="noopener">Scholar</a><a href="https://github.com/Heatdh" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/rayen-dh" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:rayendhahri@gmail.com">Email</a><a href="feed.xml">RSS</a></nav>
+  </div>
+</footer>
 <script src="js/main.js"></script>
 </body>
 </html>

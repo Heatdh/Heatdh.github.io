@@ -3,254 +3,98 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#fffaf1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
   <script>(function(){var t=null;try{t=localStorage.getItem('theme');}catch(e){}if(t!=='light'&&t!=='dark'){t='light';}document.documentElement.setAttribute('data-theme',t);})();</script>
-  <title>Projects & Engineering | Rayen Dhahri</title>
-  <meta name="description" content="Selected engineering projects by Rayen Dhahri: model optimization, edge deployment, perception, and robotics.">
+  <title>Projects · Rayen Dhahri</title>
+  <meta name="description" content="Selected engineering projects by Rayen Dhahri in model optimization, perception, NLP, robotics and applied machine learning.">
   <meta name="author" content="Rayen Dhahri">
   <link rel="canonical" href="https://rayendhahri.com/projects.html">
-
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Projects & Engineering | Rayen Dhahri">
-  <meta property="og:description" content="Selected engineering projects by Rayen Dhahri: model optimization, edge deployment, perception, and robotics.">
+  <meta property="og:title" content="Projects · Rayen Dhahri">
+  <meta property="og:description" content="Selected engineering projects by Rayen Dhahri in model optimization, perception, NLP, robotics and applied machine learning.">
   <meta property="og:url" content="https://rayendhahri.com/projects.html">
   <meta name="twitter:card" content="summary">
-
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/research.css">
-  <link rel="stylesheet" href="css/atmosphere.css">
-
-  <!-- Feeds -->
-  <link rel="alternate" type="application/rss+xml" title="Rayen Dhahri — Blog" href="https://rayendhahri.com/feed.xml">
-
-  <!-- Favicon -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="alternate" type="application/rss+xml" title="Rayen Dhahri — Notes" href="https://rayendhahri.com/feed.xml">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png?v=four-star">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=four-star">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png?v=four-star">
-  <noscript><style>.page-loader{display:none!important}.reveal,.stagger-children>*{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-  <!-- Navigation -->
-  <nav class="navbar">
-    <div class="nav-container">
-      <a href="index.html" class="nav-logo">Rayen Dhahri<span class="logo-dot"></span></a>
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="nav-name"><svg class="nav-mark" width="24" height="24" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16.0" cy="16.0" r="14.25" fill="none" stroke="currentColor" stroke-width="1.25"/><g fill="currentColor" opacity=".28"><circle cx="8.5" cy="8.5" r="0.9"/><circle cx="8.5" cy="13.5" r="0.9"/><circle cx="8.5" cy="18.5" r="0.9"/><circle cx="8.5" cy="23.5" r="0.9"/><circle cx="13.5" cy="8.5" r="0.9"/><circle cx="13.5" cy="23.5" r="0.9"/><circle cx="18.5" cy="8.5" r="0.9"/><circle cx="18.5" cy="23.5" r="0.9"/><circle cx="23.5" cy="8.5" r="0.9"/><circle cx="23.5" cy="13.5" r="0.9"/><circle cx="23.5" cy="18.5" r="0.9"/><circle cx="23.5" cy="23.5" r="0.9"/></g><g fill="#f08a24"><circle cx="13.5" cy="13.5" r="2.1"/><circle cx="13.5" cy="18.5" r="2.1"/><circle cx="18.5" cy="13.5" r="2.1"/><circle cx="18.5" cy="18.5" r="2.1"/></g></svg><span>Rayen Dhahri</span></a>
+    <nav aria-label="Primary">
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
+        <li><a href="publications.html">Publications</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
-        <li><a href="publications.html">Research</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
         <li><a href="blog.html">Notes</a></li>
         <li><a href="cv.html">CV</a></li>
       </ul>
-      <div class="nav-right">
-        <button class="theme-toggle" type="button" aria-label="Switch between dark and light mode">
-          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
-      </div>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch between dark and light mode"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="icon-btn nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
-  </nav>
+  </div>
+</header>
 
-<main class="main-content" id="main">
-<section class="page-hero"><div class="container"><p class="section-label">Engineering / Selected projects</p><h1 class="section-title">From research to working systems.</h1><p class="section-subtitle">Model optimization, perception, robotics, and applied ML across research labs and industry.</p></div></section><section class="section section-tinted"><div class="container"><p class="section-label">Research foundations</p><h2 class="section-title">Explore the published methods.</h2><div class="related-links"><a href="publications.html#physdnet">PhysDNet <span>Physics-guided edge vision ↗</span></a><a href="publications.html#quant-trim">Quant-Trim <span>Reliable low-bit deployment ↗</span></a><a href="publications.html#shaving-weights">Shaving Weights <span>Bayesian sparsification ↗</span></a></div></div></section>    <!-- Research & Industry Projects -->
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title reveal" style="font-size: 1.5rem; margin-bottom: 1.5rem;">
-          <span class="text-gradient">Research & Industry</span>
-        </h2>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <p class="label">Projects</p>
+    <h1>From research to working systems.</h1>
+    <p class="lede">Model optimization, perception, robotics and applied machine learning across research labs and industry.</p>
+  </div>
+</section>
 
-        <div class="filter-bar reveal">
-          <button class="filter-btn active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="optimization">Model Optimization</button>
-          <button class="filter-btn" data-filter="perception">Perception & CV</button>
-          <button class="filter-btn" data-filter="nlp">NLP</button>
-          <button class="filter-btn" data-filter="robotics">Robotics & Systems</button>
-          <button class="filter-btn" data-filter="applied">Applied ML</button>
-        </div>
+<section class="section">
+  <div class="wrap">
+    <div class="filters" role="group" aria-label="Filter projects"><button class="chip filter-btn" type="button" data-filter="all" aria-pressed="true">All</button><button class="chip filter-btn" type="button" data-filter="optimization" aria-pressed="false">Model optimization</button><button class="chip filter-btn" type="button" data-filter="perception" aria-pressed="false">Perception</button><button class="chip filter-btn" type="button" data-filter="nlp" aria-pressed="false">NLP</button><button class="chip filter-btn" type="button" data-filter="robotics" aria-pressed="false">Robotics &amp; systems</button><button class="chip filter-btn" type="button" data-filter="applied" aria-pressed="false">Applied ML</button></div>
+    <ol class="projects">
+<li class="project" data-category="optimization"><div class="project-meta"><span class="label">Model optimization</span><span class="label">ZEISS · 2025 – now</span></div><div><h3>Foundation models for edge deployment</h3><p>Optimizing vision foundation models and language models for real-time inference on edge accelerators. Quantization, distillation and architecture-aware compression connect model quality with latency, memory and energy budgets.</p><p class="tags"><span>PyTorch</span><span>TensorRT</span><span>ONNX</span><span>Quantization</span></p><div class="pub-links"><a class="chip" href="publications.html#quant-trim">Related: Quant-Trim <span aria-hidden="true">↗</span></a></div></div></li>
+<li class="project" data-category="optimization"><div class="project-meta"><span class="label">Model optimization</span><span class="label">Intel · 2022</span></div><div><h3>Sparse and quantized networks for edge inference</h3><p>Combined sparsification and quantization pipelines for edge deployment, benchmarked across SparseZoo models for INT8 and pruned inference on CPU and accelerator backends.</p><p class="tags"><span>PyTorch</span><span>Apache TVM</span><span>SparseZoo</span><span>TFLite</span></p><div class="pub-links"><a class="chip" href="https://www.mdsi.tum.de/fileadmin/w00cet/di-lab/pdf/SigOpt_SS2022_Final_Report.pdf" target="_blank" rel="noopener">Technical report <span aria-hidden="true">↗</span></a></div></div></li>
+<li class="project" data-category="optimization"><div class="project-meta"><span class="label">Model optimization</span><span class="label">BMW · 2023 – 2024</span></div><div><h3>Neural network optimization for automotive ECUs</h3><p>An end-to-end framework for deploying neural networks on automotive electronic control units, covering quantization, ONNX graph optimization and backend-specific compilation.</p><p class="tags"><span>PyTorch</span><span>ONNX</span><span>TFLite</span><span>Apache TVM</span></p></div></li>
+<li class="project" data-category="optimization"><div class="project-meta"><span class="label">Optimization</span><span class="label">Huawei · 2023</span></div><div><h3>Robot fleet task optimization with RL and LLMs</h3><p>Multi-robot task assignment and monitoring with reinforcement learning and LLM-based planners, with compressed control networks for on-device inference on Jetson in SLAM-based environments.</p><p class="tags"><span>PyTorch</span><span>RL</span><span>LLMs</span><span>ROS</span><span>Jetson</span><span>SLAM</span></p></div></li>
+<li class="project" data-category="optimization"><div class="project-meta"><span class="label">Hardware</span><span class="label">Infineon · 2020 – 2023</span></div><div><h3>AI pipeline for microchip leakage detection</h3><p>A production pipeline for semiconductor leakage detection using efficient autoencoders, plus an NFC encoder/decoder in VHDL to replace RAM in embedded NFC systems.</p><p class="tags"><span>PyTorch</span><span>Autoencoders</span><span>VHDL</span><span>Verilog</span></p></div></li>
+<li class="project" data-category="perception"><div class="project-meta"><span class="label">Perception</span><span class="label">CARIAD · 2024</span></div><div><h3>Open-world instance segmentation with knowledge distillation</h3><p>Perception of unknown and novel objects using instance segmentation, language-to-vision alignment and knowledge distillation, evaluated on public benchmarks.</p><p class="tags"><span>Transformers</span><span>Segmentation</span><span>Distillation</span><span>COCO</span></p></div></li>
+<li class="project" data-category="perception"><div class="project-meta"><span class="label">Perception</span><span class="label">EPFL · 2022 – 2023</span></div><div><h3>Data augmentation for saliency prediction</h3><p>Augmentation strategies for visual saliency prediction models, with competitive results on the MIT300 benchmark.</p><p class="tags"><span>PyTorch</span><span>OpenCV</span><span>MIT300</span></p></div></li>
+<li class="project" data-category="perception"><div class="project-meta"><span class="label">Perception</span><span class="label">TUM</span></div><div><h3>Real-time license plate detection and pedestrian tracking</h3><p>An end-to-end pipeline combining OCR with Kalman filtering for licence plate recognition and multi-object pedestrian tracking in real-time video.</p><p class="tags"><span>PyTorch</span><span>OpenCV</span><span>Kalman filter</span><span>OCR</span></p></div></li>
+<li class="project" data-category="nlp"><div class="project-meta"><span class="label">NLP</span><span class="label">TUM · 2022</span></div><div><h3>Key point extraction from legal judgements</h3><p>Automated extraction of key points from the premises of legal judgements using BERT, IBM Debater, PageRank and clustering.</p><p class="tags"><span>BERT</span><span>PageRank</span><span>Clustering</span></p><div class="pub-links"><a class="chip" href="https://arxiv.org/abs/2212.12238" target="_blank" rel="noopener">arXiv <span aria-hidden="true">↗</span></a></div></div></li>
+<li class="project" data-category="nlp"><div class="project-meta"><span class="label">NLP</span><span class="label">EPFL · 2022</span></div><div><h3>Globywood: global cinema trend analysis</h3><p>Large-scale analysis of world cinema trends across decades and regions using sentence embeddings, clustering and statistical methods on plot corpora.</p><p class="tags"><span>SentenceTransformers</span><span>BERT</span><span>NLTK</span><span>SciPy</span></p><div class="pub-links"><a class="chip" href="https://github.com/epfl-ada/ada-2022-project-robopros" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></div></div></li>
+<li class="project" data-category="robotics"><div class="project-meta"><span class="label">Robotics</span><span class="label">UnternehmerTUM</span></div><div><h3>Autonomous agricultural robot with real-time classification</h3><p>A field robot for real-time raspberry plant gender classification and precision spraying, with on-device TensorRT inference on Jetson and a custom CUDA pipeline.</p><p class="tags"><span>TensorRT</span><span>Jetson</span><span>CUDA</span><span>OpenCV</span></p><div class="pub-links"><a class="chip" href="https://www.youtube.com/watch?v=A1FOvJhN_ME" target="_blank" rel="noopener">Demo video <span aria-hidden="true">↗</span></a></div></div></li>
+<li class="project" data-category="robotics"><div class="project-meta"><span class="label">Robotics</span><span class="label">EPFL</span></div><div><h3>Vision-based SLAM navigation robot</h3><p>Autonomous navigation with SLAM-based localization and path planning, fusing vision and LiDAR for obstacle avoidance in dynamic environments.</p><p class="tags"><span>ROS</span><span>SLAM</span><span>OpenCV</span></p></div></li>
+<li class="project" data-category="robotics"><div class="project-meta"><span class="label">Systems</span><span class="label">TUM · 2020 – 2021</span></div><div><h3>Instruction set simulator: ELF loader</h3><p>An ELF loader and memory-layout manager for RISC-V simulation in the ETISS instruction set simulator.</p><p class="tags"><span>C++</span><span>RISC-V</span><span>ELF</span></p></div></li>
+<li class="project" data-category="applied"><div class="project-meta"><span class="label">Applied ML</span><span class="label">LauzHack</span></div><div><h3>Breast cancer detection and segmentation from MRI</h3><p>A transformer-based model for 3D MRI breast cancer detection and segmentation, built in 24 hours with a Docker-based inference pipeline.</p><p class="tags"><span>Transformers</span><span>PyTorch</span><span>Docker</span><span>Medical imaging</span></p></div></li>
+<li class="project" data-category="applied"><div class="project-meta"><span class="label">Applied ML</span><span class="label">TUM.AI</span></div><div><h3>Pre-symptomatic disease detection from wearables</h3><p>Anomaly detection on physiological time series from wearables for early disease detection before symptom onset.</p><p class="tags"><span>PyTorch</span><span>Time series</span><span>NeuroKit2</span></p></div></li>
+    </ol>
+  </div>
+</section>
 
-        <div class="projects-grid stagger-children">
-<article class="glass-card project-card" data-category="optimization"><span class="project-category">Model Optimization · ZEISS</span><h3 class="project-title">Foundation Models for Edge Deployment</h3><p class="project-org">Carl Zeiss · 2025 — Present</p><p class="project-desc">Optimizing vision foundation models and language models for real-time inference on edge accelerators. Quantization, distillation, and architecture-aware compression connect model quality with latency, memory, and energy budgets.</p><div class="project-tags"><span class="tag">PyTorch</span><span class="tag">TensorRT</span><span class="tag">ONNX</span><span class="tag">Quantization</span></div><a class="text-link" href="publications.html#quant-trim">Related research: Quant-Trim ↗</a></article>
-
-          <!-- Model Optimization -->
-          <div class="glass-card project-card" data-category="optimization">
-            <span class="project-category">Model Optimization · Intel</span>
-            <h3 class="project-title">Sparse & Quantized Networks for Edge Inference</h3>
-            <p class="project-org">Intel Data Innovation Lab, Munich — 2022</p>
-            <p class="project-desc">Researched and implemented combined sparsification + quantization pipelines for edge device deployment. Benchmarked across SparseZoo models targeting INT8/pruned inference on CPU and accelerator backends.</p>
-            <div class="project-tags">
-              <span class="tag">PyTorch</span><span class="tag">Apache TVM</span><span class="tag">SparseZoo</span><span class="tag">TFLite</span>
-            </div>
-            <a href="https://www.mdsi.tum.de/fileadmin/w00cet/di-lab/pdf/SigOpt_SS2022_Final_Report.pdf" target="_blank" class="project-link">
-              Technical Report
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-          </div>
-
-          <div class="glass-card project-card" data-category="optimization">
-            <span class="project-category">Model Optimization · BMW</span>
-            <h3 class="project-title">Neural Network Optimization for Automotive ECUs</h3>
-            <p class="project-org">BMW, Munich — 2023–2024</p>
-            <p class="project-desc">Designed an end-to-end optimization framework for deploying neural networks on automotive Edge Control Units. Pipeline encompasses quantization, graph optimization (ONNX), and backend-specific compilation targeting resource-constrained ECU hardware.</p>
-            <div class="project-tags">
-              <span class="tag">PyTorch</span><span class="tag">ONNX</span><span class="tag">TFLite</span><span class="tag">Apache TVM</span>
-            </div>
-          </div>
-
-          <div class="glass-card project-card" data-category="optimization">
-            <span class="project-category">Optimization · Huawei</span>
-            <h3 class="project-title">Robot Fleet Task Optimization with RL & LLMs</h3>
-            <p class="project-org">Huawei Munich Research Center — 2023</p>
-            <p class="project-desc">Optimized multi-robot task assignment and monitoring using reinforcement learning and LLM-based planners. Compressed control networks for on-device inference on Jetson platforms in SLAM-based environments.</p>
-            <div class="project-tags">
-              <span class="tag">PyTorch</span><span class="tag">RL</span><span class="tag">LLMs</span><span class="tag">ROS</span><span class="tag">Jetson</span><span class="tag">SLAM</span>
-            </div>
-          </div>
-
-          <div class="glass-card project-card" data-category="optimization">
-            <span class="project-category">Hardware · Infineon</span>
-            <h3 class="project-title">AI Pipeline for Microchip Leakage Detection</h3>
-            <p class="project-org">Infineon Technologies, Munich — 2020–2023</p>
-            <p class="project-desc">Built a production AI pipeline for semiconductor leakage detection using efficient autoencoders. Also designed an NFC encoder/decoder in VHDL to replace RAM in embedded NFC systems.</p>
-            <div class="project-tags">
-              <span class="tag">PyTorch</span><span class="tag">Autoencoder</span><span class="tag">VHDL</span><span class="tag">Verilog</span>
-            </div>
-          </div>
-
-          <!-- Perception & CV -->
-          <div class="glass-card project-card" data-category="perception">
-            <span class="project-category">Perception · CARIAD</span>
-            <h3 class="project-title">Open-World Instance Segmentation with Knowledge Distillation</h3>
-            <p class="project-org">CARIAD (Volkswagen Group), Munich — 2024</p>
-            <p class="project-desc">Developed visual perception techniques for unknown/novel objects using instance segmentation, language-to-vision alignment, and knowledge distillation. Evaluated on public perception benchmarks.</p>
-            <div class="project-tags">
-              <span class="tag">Transformers</span><span class="tag">Segmentation</span><span class="tag">Knowledge Distillation</span><span class="tag">COCO</span>
-            </div>
-          </div>
-
-          <div class="glass-card project-card" data-category="perception">
-            <span class="project-category">Perception · EPFL</span>
-            <h3 class="project-title">Data Augmentation for Saliency Prediction</h3>
-            <p class="project-org">EPFL, Lausanne — 2022–2023</p>
-            <p class="project-desc">Developed novel augmentation strategies for visual saliency prediction models, achieving competitive performance on the MIT300 Validation benchmark.</p>
-            <div class="project-tags">
-              <span class="tag">PyTorch</span><span class="tag">OpenCV</span><span class="tag">MIT300</span>
-            </div>
-          </div>
-
-          <div class="glass-card project-card" data-category="perception">
-            <span class="project-category">Perception · TUM</span>
-            <h3 class="project-title">Real-Time License Plate Detection & Pedestrian Tracking</h3>
-            <p class="project-org">TUM, Munich</p>
-            <p class="project-desc">End-to-end pipeline combining OCR with Kalman filtering for license plate recognition and multi-object pedestrian tracking in real-time video streams.</p>
-            <div class="project-tags">
-              <span class="tag">PyTorch</span><span class="tag">OpenCV</span><span class="tag">Kalman Filter</span><span class="tag">OCR</span>
-            </div>
-          </div>
-
-          <!-- NLP -->
-          <div class="glass-card project-card" data-category="nlp">
-            <span class="project-category">NLP · TUM</span>
-            <h3 class="project-title">Key Point Extraction from Legal Judgements</h3>
-            <p class="project-org">TUM, Munich — 2022 · Published on arXiv</p>
-            <p class="project-desc">Automated extraction of key points from legal document premises using BERT, IBM Debater, PageRank, and clustering. Paper published on arXiv.</p>
-            <div class="project-tags">
-              <span class="tag">BERT</span><span class="tag">PageRank</span><span class="tag">Clustering</span><span class="tag">IBM Debater</span>
-            </div>
-            <a href="https://arxiv.org/abs/2212.12238" target="_blank" class="project-link">
-              arXiv Paper
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-          </div>
-
-          <div class="glass-card project-card" data-category="nlp">
-            <span class="project-category">NLP · EPFL</span>
-            <h3 class="project-title">Globywood — Global Cinema Trend Analysis</h3>
-            <p class="project-org">EPFL Applied Data Analysis — 2022</p>
-            <p class="project-desc">Large-scale NLP analysis of world cinema trends across decades and geographies using sentence embeddings, clustering, and statistical methods on movie plot corpora.</p>
-            <div class="project-tags">
-              <span class="tag">SentenceTransformer</span><span class="tag">BERT</span><span class="tag">NLTK</span><span class="tag">SciPy</span>
-            </div>
-            <a href="https://github.com/epfl-ada/ada-2022-project-robopros" target="_blank" class="project-link">
-              GitHub
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-          </div>
-
-          <!-- Robotics & Systems -->
-          <div class="glass-card project-card" data-category="robotics">
-            <span class="project-category">Robotics · UnternehmerTUM</span>
-            <h3 class="project-title">Autonomous Agricultural Robot with Real-Time Classification</h3>
-            <p class="project-org">UnternehmerTUM, Munich</p>
-            <p class="project-desc">Designed a field robot for real-time raspberry plant gender classification and precision spraying. On-device inference via TensorRT on Jetson with custom CUDA pipeline.</p>
-            <div class="project-tags">
-              <span class="tag">TensorRT</span><span class="tag">Jetson</span><span class="tag">CUDA</span><span class="tag">OpenCV</span><span class="tag">PyTorch</span>
-            </div>
-            <a href="https://www.youtube.com/watch?v=A1FOvJhN_ME" target="_blank" class="project-link">
-              Demo Video
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-          </div>
-
-          <div class="glass-card project-card" data-category="robotics">
-            <span class="project-category">Robotics · EPFL</span>
-            <h3 class="project-title">Vision-SLAM Autonomous Navigation Robot</h3>
-            <p class="project-org">EPFL, Lausanne</p>
-            <p class="project-desc">Autonomous robot with visual navigation using SLAM-based localization and path planning. Fused vision and LIDAR data for obstacle avoidance in dynamic environments.</p>
-            <div class="project-tags">
-              <span class="tag">ROS</span><span class="tag">SLAM</span><span class="tag">OpenCV</span><span class="tag">PyTorch</span>
-            </div>
-          </div>
-
-          <div class="glass-card project-card" data-category="robotics">
-            <span class="project-category">Systems · TUM</span>
-            <h3 class="project-title">Instruction Set Simulator — ELF Loader</h3>
-            <p class="project-org">TUM, Chair of Electronic Design Automation — 2020–2021</p>
-            <p class="project-desc">Contributed to the ETISS Instruction Set Simulator. Implemented a full ELF loader and memory layout manager for RISC-V architecture simulation.</p>
-            <div class="project-tags">
-              <span class="tag">C++</span><span class="tag">RISC-V</span><span class="tag">ELF</span><span class="tag">Systems</span>
-            </div>
-          </div>
-
-          <!-- Applied ML -->
-          <div class="glass-card project-card" data-category="applied">
-            <span class="project-category">Applied · Lauzhack</span>
-            <h3 class="project-title">Breast Cancer Detection & Segmentation from MRI</h3>
-            <p class="project-org">Lauzhack Hackathon, Lausanne</p>
-            <p class="project-desc">Transformer-based model for 3D MRI breast cancer detection and segmentation. Built during a 24-hour hackathon with Docker-based inference pipeline.</p>
-            <div class="project-tags">
-              <span class="tag">Transformers</span><span class="tag">PyTorch</span><span class="tag">Docker</span><span class="tag">Medical Imaging</span>
-            </div>
-          </div>
-
-          <div class="glass-card project-card" data-category="applied">
-            <span class="project-category">Applied · TUM.AI</span>
-            <h3 class="project-title">Pre-Symptomatic Disease Detection from Wearables</h3>
-            <p class="project-org">TUM.AI, Munich</p>
-            <p class="project-desc">Anomaly detection on physiological time-series from wearable devices for early disease detection before symptom onset. Used neural ODE-inspired architectures.</p>
-            <div class="project-tags">
-              <span class="tag">PyTorch</span><span class="tag">Time Series</span><span class="tag">NeuroKit2</span><span class="tag">Docker</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-<section class="section contact-section"><div class="container contact-row"><div><p class="section-label">Let’s connect</p><h2>Research questions. Real-world constraints.</h2><p>Get in touch about efficient AI, research collaboration, or edge deployment.</p></div><a class="btn btn-primary" href="mailto:rayendhahri@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div></section>
+<section class="contact">
+  <div class="wrap">
+    <div>
+      <p class="label">Contact</p>
+      <h2>Open to research collaboration on efficient and reliable machine learning.</h2>
+    </div>
+    <a class="btn" href="mailto:rayendhahri@gmail.com">rayendhahri@gmail.com</a>
+  </div>
+</section>
 </main>
-<footer class="footer"><div class="container"><div class="footer-content">
-  <p class="footer-text">© 2026 Rayen Dhahri · Research &amp; engineering · Munich</p>
-  <div class="footer-links"><a href="https://github.com/Heatdh" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/rayen-dh" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:rayendhahri@gmail.com">Email</a><a href="feed.xml">RSS</a></div>
-</div></div></footer>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>© 2026 Rayen Dhahri · Munich</p>
+    <nav aria-label="Elsewhere"><a href="https://scholar.google.com/scholar?q=Rayen+Dhahri" target="_blank" rel="noopener">Scholar</a><a href="https://github.com/Heatdh" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/rayen-dh" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:rayendhahri@gmail.com">Email</a><a href="feed.xml">RSS</a></nav>
+  </div>
+</footer>
 <script src="js/main.js"></script>
 </body>
 </html>

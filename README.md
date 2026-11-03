@@ -5,19 +5,17 @@ Rayen Dhahri's research website. Static HTML, CSS, and JavaScript hosted on GitH
 ## Structure
 
 ```text
-index.html          Research introduction, selected papers, current work
-publications.html   Paper summaries, authors, figures, and resources
+index.html          Introduction, news, selected papers, research interests
+publications.html   Full entries by year: authors, abstracts, figures, links, BibTeX
 about.html          Biography, background, and certifications
 projects.html       Research links and filterable engineering archive
 cv.html             Experience, education, skills, and printable CV
 blog.html           Research and engineering notes
 blog/               Individual posts and authoring template
-assets/img/         Original paper figures, generated avatar, and landscape
+assets/img/         Original paper figures, application illustration, logo, favicons
 assets/papers/      Papers approved for public distribution
-css/style.css       Archive layouts and base styles
-css/research.css    Shared editorial theme and responsive research layouts
-css/atmosphere.css  Generated landscape, ivory/jade palette, and surface styling
-js/main.js          Themes, mobile navigation, filters, and CV printing
+css/site.css        The single stylesheet: tokens, layouts, light/dark, print
+js/main.js          Themes, mobile navigation, filters, BibTeX copy, CV printing
 feed.xml            RSS feed
 sitemap.xml         Search-engine sitemap
 ```
@@ -32,15 +30,20 @@ From the repository directory, run `python -m http.server 8000 --bind 127.0.0.1`
 - Use exact author lists, years, and venue distinctions. Quant-Trim is a EurIPS 2025 **workshop** paper.
 - The PhysDNet emergency-response image is an application illustration. Its caption distinguishes that potential application from reported benchmark results.
 - Quant-Trim and SpaM use original Figure 1 images extracted from the supplied public papers. All three featured papers have directly accessible PDF files.
-- Keep anonymous and unpublished submissions out of the repository, including PDFs, figures, titles, method names, distinctive results, and source notes. Mention ongoing research only in general terms until disclosure is authorized.
+- Each publication entry carries a copyable BibTeX block. The PhysDNet PDF is the NeurIPS 2026 camera-ready; code lives at github.com/Heatdh/PhysDnet.
+- Keep anonymous and unpublished submissions out of the repository, including PDFs, figures, titles, method names, distinctive results, and source notes. The site may name the venues where work is under review (currently ICLR, CVPR and AAMAS 2027) but nothing that identifies a submission.
 
 ## Publishing a note
 
 1. Copy `blog/_post-template.html` to `blog/YYYY-MM-DD-slug.html` and fill every placeholder.
-2. Add a card at the top of `blog.html`, using a supported category: `efficient-ai`, `llm`, `deployment`, or `research`.
+2. Copy the list item at the top of `blog.html`, update it, and paste it first (newest first).
 3. Add the item to `feed.xml` and its URL to `sitemap.xml`.
 4. Commit and push to the deployment branch when ready. GitHub Pages publishes the static files.
 
 ## Shared design
 
-Every page loads all three stylesheets. The generated landscape coordinates with the Goku-on-Nimbus illustration; original scientific figures remain on clear white surfaces. The light theme is the default; the navigation toggle persists the visitor's choice when storage is available. Content remains visible without JavaScript. Mobile navigation and archive filters use accessible buttons. The CV supports the browser's print/save-as-PDF flow with a dedicated print layout.
+Every page loads `css/site.css` only. The system is deliberately quiet: warm paper and graphite surfaces, thin rules, Space Grotesk headings, Inter body text, JetBrains Mono annotations, and one teal accent. No background imagery, glow, blur, or scroll animation; original scientific figures sit on clear white surfaces. The light theme is the default; the navigation toggle persists the visitor's choice when storage is available. Content remains visible without JavaScript. Mobile navigation and archive filters use accessible buttons. The CV supports the browser's print/save-as-PDF flow with a dedicated print layout.
+
+## Logo
+
+The nav mark is a ring around a 4×4 weight matrix: twelve weights pruned to faint dots, four survivors in orange in the four-star Dragon Ball layout, for a smaller model and a better question. It is inlined in every page header so it follows the light/dark theme; `assets/img/logo.svg` is a standalone version with star-shaped survivors.

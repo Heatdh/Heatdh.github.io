@@ -3,82 +3,181 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#fffaf1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
   <script>(function(){var t=null;try{t=localStorage.getItem('theme');}catch(e){}if(t!=='light'&&t!=='dark'){t='light';}document.documentElement.setAttribute('data-theme',t);})();</script>
-  <title>Research & Publications | Rayen Dhahri</title>
-  <meta name="description" content="Papers by Rayen Dhahri: PhysDNet, Quant-Trim, and Shaving Weights with Occam’s Razor. Efficient AI, physics-guided vision, and Bayesian sparsification.">
+  <title>Publications · Rayen Dhahri</title>
+  <meta name="description" content="Papers by Rayen Dhahri: PhysDNet (NeurIPS 2026), Quant-Trim (EurIPS 2025 workshop) and Shaving Weights with Occam’s Razor (NeurIPS 2024).">
   <meta name="author" content="Rayen Dhahri">
   <link rel="canonical" href="https://rayendhahri.com/publications.html">
-
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Research & Publications | Rayen Dhahri">
-  <meta property="og:description" content="Papers by Rayen Dhahri: PhysDNet, Quant-Trim, and Shaving Weights with Occam’s Razor. Efficient AI, physics-guided vision, and Bayesian sparsification.">
+  <meta property="og:title" content="Publications · Rayen Dhahri">
+  <meta property="og:description" content="Papers by Rayen Dhahri: PhysDNet (NeurIPS 2026), Quant-Trim (EurIPS 2025 workshop) and Shaving Weights with Occam’s Razor (NeurIPS 2024).">
   <meta property="og:url" content="https://rayendhahri.com/publications.html">
   <meta name="twitter:card" content="summary">
-
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/research.css">
-  <link rel="stylesheet" href="css/atmosphere.css">
-
-  <!-- Feeds -->
-  <link rel="alternate" type="application/rss+xml" title="Rayen Dhahri — Blog" href="https://rayendhahri.com/feed.xml">
-
-  <!-- Favicon -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="alternate" type="application/rss+xml" title="Rayen Dhahri — Notes" href="https://rayendhahri.com/feed.xml">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png?v=four-star">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=four-star">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png?v=four-star">
-  <noscript><style>.page-loader{display:none!important}.reveal,.stagger-children>*{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-  <!-- Navigation -->
-  <nav class="navbar">
-    <div class="nav-container">
-      <a href="index.html" class="nav-logo">Rayen Dhahri<span class="logo-dot"></span></a>
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="nav-name"><svg class="nav-mark" width="24" height="24" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16.0" cy="16.0" r="14.25" fill="none" stroke="currentColor" stroke-width="1.25"/><g fill="currentColor" opacity=".28"><circle cx="8.5" cy="8.5" r="0.9"/><circle cx="8.5" cy="13.5" r="0.9"/><circle cx="8.5" cy="18.5" r="0.9"/><circle cx="8.5" cy="23.5" r="0.9"/><circle cx="13.5" cy="8.5" r="0.9"/><circle cx="13.5" cy="23.5" r="0.9"/><circle cx="18.5" cy="8.5" r="0.9"/><circle cx="18.5" cy="23.5" r="0.9"/><circle cx="23.5" cy="8.5" r="0.9"/><circle cx="23.5" cy="13.5" r="0.9"/><circle cx="23.5" cy="18.5" r="0.9"/><circle cx="23.5" cy="23.5" r="0.9"/></g><g fill="#f08a24"><circle cx="13.5" cy="13.5" r="2.1"/><circle cx="13.5" cy="18.5" r="2.1"/><circle cx="18.5" cy="13.5" r="2.1"/><circle cx="18.5" cy="18.5" r="2.1"/></g></svg><span>Rayen Dhahri</span></a>
+    <nav aria-label="Primary">
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
+        <li><a href="publications.html" aria-current="page">Publications</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="projects.html">Projects</a></li>
-        <li><a href="publications.html" class="active" aria-current="page">Research</a></li>
         <li><a href="blog.html">Notes</a></li>
         <li><a href="cv.html">CV</a></li>
       </ul>
-      <div class="nav-right">
-        <button class="theme-toggle" type="button" aria-label="Switch between dark and light mode">
-          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
-      </div>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch between dark and light mode"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="icon-btn nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
-  </nav>
+  </div>
+</header>
 
-<main class="main-content" id="main">
-<section class="page-hero"><div class="container"><p class="section-label">Research / Publications</p><h1 class="section-title">Learning for efficient intelligence.</h1><p class="section-subtitle">Selected papers on physics-guided perception, cross-platform quantization, and Bayesian sparsification.</p></div></section>
-<section class="section publications-section"><div class="container"><div class="profile-links"><a href="https://scholar.google.com/scholar?q=Rayen+Dhahri" target="_blank" rel="noopener">Google Scholar ↗</a><a href="https://arxiv.org/search/?query=Rayen+Dhahri&amp;searchtype=author" target="_blank" rel="noopener">arXiv ↗</a></div><div class="publication-index"><a href="#physdnet">01 PhysDNet</a><a href="#quant-trim">02 Quant-Trim</a><a href="#shaving-weights">03 Shaving Weights</a><a href="#earlier-work">Earlier work</a></div>
-<article class="research-paper" id="physdnet"><div class="paper-number">01 <span>2026</span></div><div class="paper-body"><p class="paper-meta">NeurIPS 2026 · Main track · First author</p><h2>PhysDNet: Physics-Driven Gradient Amplification for Real-Time Image Dehazing</h2><p class="paper-authors"><strong>Rayen Dhahri</strong>, Lei Sun, Victor Javier Kartsch Morinigo, Alice Pagnoux, Luca Benini, Danda Pani Paudel, Luc Van Gool</p><p>A lightweight network fuses time-gated NIR imagery with sparse LiDAR. A physics-based auxiliary head amplifies gradients in regions of dense haze during training; only the direct restoration head is deployed.</p><div class="contribution"><h3>The contribution</h3><p>Use physical inversion to shape optimization, concentrating learning on degraded pixels while keeping the inference footprint unchanged.</p></div><dl class="paper-results"><div><dt>+1.67 dB</dt><dd>PSNR vs. FFA-Net on Seeing Through Fog</dd></div><div><dt>5.2× lower</dt><dd>Compute for the reported comparison</dd></div><div><dt>29–99 FPS</dt><dd>L/M/S NPU variants, under 4 W</dd></div><div><dt>54.9%</dt><dd>Fog-induced detection loss recovered</dd></div></dl>
-<figure class="research-figure"><a href="assets/img/physdnet-application.png"><img src="assets/img/physdnet-application.png" width="1586" height="992" alt="PhysDNet: density-adaptive gradient amplification during training, multimodal restoration, and an illustrative emergency-response application" loading="lazy"></a><figcaption>Application illustration supplied by the author. Emergency response is a potential application; the reported metrics come from the paper’s benchmark evaluations.</figcaption></figure>
-<details class="paper-details"><summary>Architecture overview</summary><figure class="research-figure"><img src="assets/img/physdnet-teaser.png" width="1692" height="492" alt="Dual NIR and LiDAR encoders, mask-aware fusion, a deployed direct head, and a training-only physics head" loading="lazy"><figcaption>The physics head affects training. The direct restoration head runs at inference.</figcaption></figure></details>
-<div class="pub-links"><a class="btn btn-primary btn-sm" href="assets/papers/physdnet.pdf">Read paper (PDF) ↗</a><a class="btn btn-outline btn-sm" href="https://rayendhahri.com/PhysDnet/" target="_blank" rel="noopener">Project page ↗</a><a class="btn btn-outline btn-sm" href="https://anonymous.4open.science/r/PhysDNet-1D62/" target="_blank" rel="noopener">Code &amp; checkpoints ↗</a></div></div></article>
-<article class="research-paper" id="quant-trim"><div class="paper-number">02 <span>2025</span></div><div class="paper-body"><p class="paper-meta">EurIPS 2025 workshop · First author</p><h2>Quant-Trim in Practice: Improved Cross-Platform Low-Bit Deployment on Edge NPUs</h2><p class="paper-authors"><strong>Rayen Dhahri</strong>, Steffen Urban · Carl Zeiss AG</p><p class="venue-detail">Workshop: Rethinking AI: Efficiency, Frugality, and Sustainability</p><p>Different edge compilers can turn the same floating-point checkpoint into very different low-bit models. Quant-Trim combines progressive fake quantization with reverse pruning to reduce sensitivity to scaling and clipping choices.</p><div class="contribution"><h3>The contribution</h3><p>A training-time approach to hardware-neutral checkpoints, designed to reduce the need for backend-specific retraining and graph changes.</p></div><figure class="research-figure diagram"><img src="assets/img/quant-trim-figure.png" width="1210" height="454" alt="Original Quant-Trim training pipeline figure from the paper" loading="lazy"><figcaption>Figure 1 from Quant-Trim: training-time reverse pruning and progressive fake quantization, followed by standard export.</figcaption></figure><div class="pub-links"><a href="https://arxiv.org/abs/2511.15300" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Paper on arXiv ↗</a><a href="assets/papers/quant-trim.pdf" class="btn btn-outline btn-sm" target="_blank" rel="noopener">PDF ↗</a></div></div></article>
-<article class="research-paper" id="shaving-weights"><div class="paper-number">03 <span>2024</span></div><div class="paper-body"><p class="paper-meta">NeurIPS 2024 · Main track · First author</p><h2>Shaving Weights with Occam’s Razor: Bayesian Sparsification for Neural Networks Using the Marginal Likelihood</h2><p class="paper-authors"><strong>Rayen Dhahri</strong>, Alexander Immer, Betrand Charpentier, Stephan Günnemann, Vincent Fortuin</p><p>Sparsifiability via the Marginal likelihood (SpaM) uses Bayesian model selection and sparsity-inducing priors to train networks that are easier to prune. The approach supports structured and unstructured sparsification.</p><div class="contribution"><h3>The contribution</h3><p>Improve the model’s capacity to be pruned during training. Reuse the Laplace posterior precision to obtain Optimal Posterior Damage, an inexpensive pruning criterion.</p></div><figure class="research-figure diagram"><img src="assets/img/shaving-weights-figure.png" width="1230" height="462" alt="Original SpaM method overview from Shaving Weights with Occam’s Razor" loading="lazy"><figcaption>Figure 1 from Shaving Weights: marginal-likelihood training and posterior-based pruning for structured and unstructured sparsification.</figcaption></figure><div class="pub-links"><a href="https://neurips.cc/virtual/2024/poster/95142" class="btn btn-primary btn-sm" target="_blank" rel="noopener">NeurIPS paper ↗</a><a href="https://arxiv.org/abs/2402.15978" class="btn btn-outline btn-sm" target="_blank" rel="noopener">arXiv ↗</a><a href="assets/papers/shaving-weights.pdf" class="btn btn-outline btn-sm" target="_blank" rel="noopener">PDF ↗</a><a href="https://openreview.net/forum?id=jYOd0K74PB" class="btn btn-outline btn-sm" target="_blank" rel="noopener">AABI record ↗</a></div></div></article>
-<article class="research-paper" id="earlier-work"><div class="paper-number">04 <span>2022</span></div><div class="paper-body"><p class="paper-meta">arXiv preprint · Legal NLP</p><h2>From Judgement’s Premises Towards Key Points</h2><p>Key-point extraction from legal judgements, connecting language models and graph-based methods to automated document analysis.</p><div class="pub-links"><a href="https://arxiv.org/abs/2212.12238" class="btn btn-outline btn-sm" target="_blank" rel="noopener">Paper on arXiv ↗</a></div></div></article>
-<aside class="ongoing-research"><p class="section-label">Ongoing research</p><h2>More questions in progress.</h2><p>I am continuing work on efficient learning and intelligent systems. Details will be shared as the work becomes public.</p></aside>
-<div class="service-block"><p class="section-label">Academic service</p><h2>Scientific reviewing</h2><p>Reviewer for NeurIPS, ICML, ICLR, AAMAS, and JAIR, with interests spanning probabilistic inference, compression, computer vision, and efficient AI.</p></div>
-</div></section><section class="section contact-section"><div class="container contact-row"><div><p class="section-label">Let’s connect</p><h2>Research questions. Real-world constraints.</h2><p>Get in touch about efficient AI, research collaboration, or edge deployment.</p></div><a class="btn btn-primary" href="mailto:rayendhahri@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div></section>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <p class="label">Publications</p>
+    <h1>Research on efficient, reliable learning.</h1>
+    <p class="lede">Papers on physics-guided perception, cross-platform quantization and Bayesian sparsification. Full author lists, abstracts and citations are below.</p>
+    <div class="link-row">
+      <a href="https://scholar.google.com/scholar?q=Rayen+Dhahri" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="https://arxiv.org/search/?query=Rayen+Dhahri&amp;searchtype=author" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://github.com/Heatdh" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+<div class="pubs-year"><h2>2026</h2><ol class="pubs">
+<li class="pub" id="physdnet">
+  <a class="pub-thumb" href="assets/papers/physdnet.pdf" tabindex="-1" aria-hidden="true"><img src="assets/img/physdnet-teaser.png" width="1692" height="492" alt="" loading="lazy"></a>
+  <div>
+    <div class="pub-venue"><span class="badge">NeurIPS 2026</span><span class="badge badge-plain">Main track</span><span class="badge badge-plain">First author</span></div>
+    <h3><a href="assets/papers/physdnet.pdf" target="_blank" rel="noopener">PhysDNet: Physics-Driven Gradient Amplification for Real-Time Image Dehazing</a></h3>
+    <p class="pub-authors"><strong>Rayen Dhahri</strong>, Lei Sun, Victor Javier Kartsch Morinigo, Alice Pagnoux, Luca Benini, Danda Pani Paudel, Luc Van Gool</p>
+    <p class="pub-venue-full">Advances in Neural Information Processing Systems (NeurIPS), 2026</p>
+    <p class="pub-summary">A lightweight multimodal network that fuses time-gated NIR imagery with sparse LiDAR depth. Differentiating through a fixed Koschmieder inversion amplifies gradients where haze is densest, concentrating learning on degraded regions at no extra inference cost.</p>
+    <dl class="results"><div><dt>+1.67 dB</dt><dd>PSNR over the strongest baseline on Seeing Through Fog</dd></div><div><dt>5.2× less</dt><dd>compute in the reported comparison</dd></div><div><dt>29–99 FPS</dt><dd>L / M / S variants on NPUs, under 4 W</dd></div><div><dt>54.9%</dt><dd>of fog-induced detection loss recovered</dd></div></dl>
+    <div class="pub-links"><a class="chip chip-primary" href="assets/papers/physdnet.pdf" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a><a class="chip" href="https://rayendhahri.com/PhysDnet/" target="_blank" rel="noopener">Project page <span aria-hidden="true">↗</span></a><a class="chip" href="https://github.com/Heatdh/PhysDnet" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a><a class="chip" href="https://neurips.cc/virtual/2026/loc/sydney/poster/152574" target="_blank" rel="noopener">NeurIPS poster <span aria-hidden="true">↗</span></a></div>
+    <div class="pub-more"><details><summary>Abstract</summary><div class="detail-body"><p>Modern dehazing networks are often computationally expensive and overfit to synthetic haze, limiting real-time deployment. We introduce PhysDNet, a lightweight multimodal architecture that fuses NIR imagery with sparse LiDAR depth and is trained with a physics-constrained dual-head objective. Differentiating through a fixed Koschmieder inversion induces density-adaptive gradient amplification, acting as an implicit resource allocation mechanism that concentrates learning on heavily degraded regions without increasing inference cost.</p><p>On the Seeing Through Fog benchmark, PhysDNet outperforms competitors by 1.67 dB at 5.2× lower compute and recovers 54.9% of fog-induced detection loss. Ablations and cross-domain evaluations show that physics-guided training improves generalization, including under non-homogeneous haze that violates the Koschmieder assumption. PhysDNet is compatible with fixed-function NPUs, running at 29/45/99 FPS at under 4 W across L/M/S variants.</p></div></details><details><summary>Method figure</summary><div class="detail-body"><figure><img src="assets/img/physdnet-teaser.png" width="1692" height="492" alt="PhysDNet architecture: NIR and sparse LiDAR encoders, mask-aware fusion, a deployed restoration head and a training-only physics head" loading="lazy"><figcaption>Figure 1 from the paper.</figcaption></figure></div></details><details><summary>Application illustration</summary><div class="detail-body"><figure><img src="assets/img/physdnet-application.png" width="1586" height="992" alt="Illustration of PhysDNet in a potential emergency-response setting" loading="lazy"><figcaption>Application illustration. Emergency response is a potential use; all reported numbers come from the paper’s benchmark evaluations.</figcaption></figure></div></details><details><summary>BibTeX</summary><div class="detail-body bibtex"><pre>@inproceedings{dhahri2026physdnet,
+  title     = {{PhysDNet}: Physics-Driven Gradient Amplification for Real-Time Image Dehazing},
+  author    = {Dhahri, Rayen and Sun, Lei and Kartsch Morinigo, Victor Javier and Pagnoux, Alice and Benini, Luca and Paudel, Danda Pani and Van Gool, Luc},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2026}
+}</pre><button class="chip" type="button">Copy</button></div></details></div>
+  </div>
+</li>
+</ol></div>
+<div class="pubs-year"><h2>2025</h2><ol class="pubs">
+<li class="pub" id="quant-trim">
+  <a class="pub-thumb" href="https://arxiv.org/abs/2511.15300" tabindex="-1" aria-hidden="true"><img src="assets/img/quant-trim-figure.png" width="1210" height="454" alt="" loading="lazy"></a>
+  <div>
+    <div class="pub-venue"><span class="badge">EurIPS 2025</span><span class="badge badge-plain">Workshop</span><span class="badge badge-plain">First author</span></div>
+    <h3><a href="https://arxiv.org/abs/2511.15300" target="_blank" rel="noopener">Quant-Trim in Practice: Improved Cross-Platform Low-Bit Deployment on Edge NPUs</a></h3>
+    <p class="pub-authors"><strong>Rayen Dhahri</strong>, Steffen Urban</p>
+    <p class="pub-venue-full">EurIPS 2025 Workshop: Rethinking AI — Efficiency, Frugality, and Sustainability</p>
+    <p class="pub-summary">The same floating-point checkpoint can quantize very differently across vendor compilers. Quant-Trim combines progressive fake quantization with reverse pruning to produce a single hardware-neutral checkpoint that holds up across backends and precisions, without per-backend retraining or graph changes.</p>
+    
+    <div class="pub-links"><a class="chip chip-primary" href="https://arxiv.org/abs/2511.15300" target="_blank" rel="noopener">arXiv <span aria-hidden="true">↗</span></a><a class="chip" href="assets/papers/quant-trim.pdf" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a></div>
+    <div class="pub-more"><details><summary>Abstract</summary><div class="detail-body"><p>Specialized edge accelerators rely on low-bit quantization, but vendor compilers differ in scaling, clipping, and kernel support, often as black boxes. The same floating-point checkpoint can therefore yield inconsistent accuracy across backends, forcing practitioners to tweak flags or refactor models to vendor-friendly operator subsets.</p><p>We introduce Quant-Trim, a training-phase method that produces a hardware-neutral checkpoint robust to backend and precision choices. It combines progressive fake quantization to align training with the deployed integer grid and reverse pruning to tame outlier-driven scale inflation while preserving learnability. Quant-Trim is agnostic to quantization schemes (symmetric/asymmetric, per-tensor/per-channel, INT8/INT4) and requires no vendor-specific graph changes. Across models and tasks, it narrows the FP to low-bit gap, reduces dependence on compiler heuristics and calibration, and avoids per-backend retraining.</p></div></details><details><summary>Method figure</summary><div class="detail-body"><figure><img src="assets/img/quant-trim-figure.png" width="1210" height="454" alt="Quant-Trim pipeline: reverse pruning and progressive fake quantization during training, then standard export and compilation" loading="lazy"><figcaption>Figure 1 from the paper.</figcaption></figure></div></details><details><summary>BibTeX</summary><div class="detail-body bibtex"><pre>@inproceedings{dhahri2025quanttrim,
+  title         = {{Quant-Trim} in Practice: Improved Cross-Platform Low-Bit Deployment on Edge {NPUs}},
+  author        = {Dhahri, Rayen and Urban, Steffen},
+  booktitle     = {EurIPS 2025 Workshop: Rethinking AI: Efficiency, Frugality, and Sustainability},
+  year          = {2025},
+  eprint        = {2511.15300},
+  archivePrefix = {arXiv}
+}</pre><button class="chip" type="button">Copy</button></div></details></div>
+  </div>
+</li>
+</ol></div>
+<div class="pubs-year"><h2>2024</h2><ol class="pubs">
+<li class="pub" id="shaving-weights">
+  <a class="pub-thumb" href="https://neurips.cc/virtual/2024/poster/95142" tabindex="-1" aria-hidden="true"><img src="assets/img/shaving-weights-figure.png" width="1230" height="462" alt="" loading="lazy"></a>
+  <div>
+    <div class="pub-venue"><span class="badge">NeurIPS 2024</span><span class="badge badge-plain">Main track</span><span class="badge badge-plain">First author</span></div>
+    <h3><a href="https://neurips.cc/virtual/2024/poster/95142" target="_blank" rel="noopener">Shaving Weights with Occam’s Razor: Bayesian Sparsification for Neural Networks Using the Marginal Likelihood</a></h3>
+    <p class="pub-authors"><strong>Rayen Dhahri</strong>, Alexander Immer, Bertrand Charpentier, Stephan Günnemann, Vincent Fortuin</p>
+    <p class="pub-venue-full">Advances in Neural Information Processing Systems (NeurIPS), 2024</p>
+    <p class="pub-summary">SpaM uses the Bayesian marginal likelihood with sparsity-inducing priors as an automatic Occam’s razor, training networks that are inherently easier to prune. The Laplace posterior precision is reused as Optimal Posterior Damage (OPD), a cheap pruning criterion that is especially strong at high sparsity.</p>
+    
+    <div class="pub-links"><a class="chip chip-primary" href="https://neurips.cc/virtual/2024/poster/95142" target="_blank" rel="noopener">NeurIPS <span aria-hidden="true">↗</span></a><a class="chip" href="https://arxiv.org/abs/2402.15978" target="_blank" rel="noopener">arXiv <span aria-hidden="true">↗</span></a><a class="chip" href="assets/papers/shaving-weights.pdf" target="_blank" rel="noopener">PDF <span aria-hidden="true">↗</span></a><a class="chip" href="https://openreview.net/forum?id=jYOd0K74PB" target="_blank" rel="noopener">AABI version <span aria-hidden="true">↗</span></a></div>
+    <div class="pub-more"><details><summary>Abstract</summary><div class="detail-body"><p>Neural network sparsification is a promising avenue to save computational time and memory costs, especially as many successful models become too large to deploy naïvely on consumer hardware. While much work has focused on pruning criteria, the overall sparsifiability of the network, its capacity to be pruned without quality loss, has often been overlooked.</p><p>We present Sparsifiability via the Marginal likelihood (SpaM), a pruning framework that uses the Bayesian marginal likelihood together with sparsity-inducing priors to make neural networks more sparsifiable. The approach implements an automatic Occam’s razor that selects the most sparsifiable model that still explains the data well, for both structured and unstructured sparsification. We further show that the pre-computed posterior precision from the Laplace approximation defines a cheap pruning criterion that outperforms many more expensive approaches, particularly at high sparsity, across a range of architectures and datasets.</p></div></details><details><summary>Method figure</summary><div class="detail-body"><figure><img src="assets/img/shaving-weights-figure.png" width="1230" height="462" alt="SpaM overview: Laplace approximation and marginal-likelihood training, followed by structured and unstructured pruning" loading="lazy"><figcaption>Figure 1 from the paper.</figcaption></figure></div></details><details><summary>BibTeX</summary><div class="detail-body bibtex"><pre>@inproceedings{dhahri2024shaving,
+  title     = {Shaving Weights with {Occam's} Razor: {Bayesian} Sparsification for Neural Networks Using the Marginal Likelihood},
+  author    = {Dhahri, Rayen and Immer, Alexander and Charpentier, Bertrand and G{\"u}nnemann, Stephan and Fortuin, Vincent},
+  booktitle = {Advances in Neural Information Processing Systems},
+  volume    = {37},
+  year      = {2024}
+}</pre><button class="chip" type="button">Copy</button></div></details></div>
+  </div>
+</li>
+</ol></div>
+<div class="pubs-year"><h2>2022</h2><ol class="pubs">
+<li class="pub" id="earlier-work">
+  
+  <div>
+    <div class="pub-venue"><span class="badge badge-plain">arXiv 2022</span><span class="badge badge-plain">Legal NLP</span></div>
+    <h3><a href="https://arxiv.org/abs/2212.12238" target="_blank" rel="noopener">From Judgement’s Premises Towards Key Points</a></h3>
+    <p class="pub-authors">Oren Sultan, <strong>Rayen Dhahri</strong>, Yauheni Mardan, Tobias Eder, Georg Groh</p>
+    <p class="pub-venue-full">arXiv preprint arXiv:2212.12238, 2022</p>
+    <p class="pub-summary">Key-point extraction from the premises of legal judgements, combining language models with graph-based ranking and clustering for automated document analysis.</p>
+    
+    <div class="pub-links"><a class="chip chip-primary" href="https://arxiv.org/abs/2212.12238" target="_blank" rel="noopener">arXiv <span aria-hidden="true">↗</span></a></div>
+    <div class="pub-more"><details><summary>BibTeX</summary><div class="detail-body bibtex"><pre>@article{sultan2022judgement,
+  title   = {From Judgement's Premises Towards Key Points},
+  author  = {Sultan, Oren and Dhahri, Rayen and Mardan, Yauheni and Eder, Tobias and Groh, Georg},
+  journal = {arXiv preprint arXiv:2212.12238},
+  year    = {2022}
+}</pre><button class="chip" type="button">Copy</button></div></details></div>
+  </div>
+</li>
+</ol></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="callout" id="in-progress">
+      <p class="label">In progress</p>
+      <div><h3>Under review at ICLR, CVPR and AAMAS 2027</h3><p>Several manuscripts are under double-blind review this cycle. To respect anonymity, titles and details will appear here once the work is public.</p></div>
+    </div>
+    <div class="callout">
+      <p class="label">Service</p>
+      <div><h3>Scientific reviewing</h3><p>NeurIPS 2026 Top Reviewer. Reviewer for NeurIPS, ICML, ICLR, AAMAS and JAIR, covering probabilistic inference, model compression, computer vision and efficient AI.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap">
+    <div>
+      <p class="label">Contact</p>
+      <h2>Open to research collaboration on efficient and reliable machine learning.</h2>
+    </div>
+    <a class="btn" href="mailto:rayendhahri@gmail.com">rayendhahri@gmail.com</a>
+  </div>
+</section>
 </main>
-<footer class="footer"><div class="container"><div class="footer-content">
-  <p class="footer-text">© 2026 Rayen Dhahri · Research &amp; engineering · Munich</p>
-  <div class="footer-links"><a href="https://github.com/Heatdh" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/rayen-dh" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:rayendhahri@gmail.com">Email</a><a href="feed.xml">RSS</a></div>
-</div></div></footer>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>© 2026 Rayen Dhahri · Munich</p>
+    <nav aria-label="Elsewhere"><a href="https://scholar.google.com/scholar?q=Rayen+Dhahri" target="_blank" rel="noopener">Scholar</a><a href="https://github.com/Heatdh" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/rayen-dh" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:rayendhahri@gmail.com">Email</a><a href="feed.xml">RSS</a></nav>
+  </div>
+</footer>
 <script src="js/main.js"></script>
 </body>
 </html>

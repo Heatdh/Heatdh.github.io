@@ -1,133 +1,80 @@
 <!DOCTYPE html>
-<!--
-  ═══════════════════════════════════════════════════════════════
-  BLOG POST TEMPLATE — how to publish a new post:
-
-  1. Copy this file to blog/YYYY-MM-DD-your-slug.html
-  2. Replace every {{PLACEHOLDER}} below
-  3. Add a post card to blog.html (newest first — see the comment
-     in that file) and update the "Latest Posts" card on index.html
-  4. Add an <item> to feed.xml and a <url> to sitemap.xml
-  5. Delete this comment block if you like
-  ═══════════════════════════════════════════════════════════════
--->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#fffaf1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
   <script>(function(){var t=null;try{t=localStorage.getItem('theme');}catch(e){}if(t!=='light'&&t!=='dark'){t='light';}document.documentElement.setAttribute('data-theme',t);})();</script>
-  <title>{{POST_TITLE}} — Rayen Dhahri</title>
+  <title>{{POST_TITLE}} · Rayen Dhahri</title>
   <meta name="description" content="{{POST_EXCERPT}}">
+  <meta name="author" content="Rayen Dhahri">
   <link rel="canonical" href="https://rayendhahri.com/blog/{{POST_FILENAME}}.html">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="{{POST_TITLE}} — Rayen Dhahri">
+  <meta property="og:title" content="{{POST_TITLE}} · Rayen Dhahri">
   <meta property="og:description" content="{{POST_EXCERPT}}">
   <meta property="og:url" content="https://rayendhahri.com/blog/{{POST_FILENAME}}.html">
+  <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css">
-  <link rel="stylesheet" href="../css/research.css">
-  <link rel="stylesheet" href="../css/atmosphere.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="alternate" type="application/rss+xml" title="Rayen Dhahri — Notes" href="https://rayendhahri.com/feed.xml">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png?v=four-star">
   <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg?v=four-star">
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/img/apple-touch-icon.png?v=four-star">
-  <noscript><style>.page-loader{display:none!important}.reveal,.stagger-children>*{opacity:1!important;transform:none!important}</style></noscript>
+  <meta name="robots" content="noindex">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-
-
-
-
-    <!-- Navigation -->
-  <nav class="navbar">
-    <div class="nav-container">
-      <a href="../index.html" class="nav-logo">Rayen Dhahri<span class="logo-dot"></span></a>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a href="../index.html" class="nav-name"><svg class="nav-mark" width="24" height="24" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16.0" cy="16.0" r="14.25" fill="none" stroke="currentColor" stroke-width="1.25"/><g fill="currentColor" opacity=".28"><circle cx="8.5" cy="8.5" r="0.9"/><circle cx="8.5" cy="13.5" r="0.9"/><circle cx="8.5" cy="18.5" r="0.9"/><circle cx="8.5" cy="23.5" r="0.9"/><circle cx="13.5" cy="8.5" r="0.9"/><circle cx="13.5" cy="23.5" r="0.9"/><circle cx="18.5" cy="8.5" r="0.9"/><circle cx="18.5" cy="23.5" r="0.9"/><circle cx="23.5" cy="8.5" r="0.9"/><circle cx="23.5" cy="13.5" r="0.9"/><circle cx="23.5" cy="18.5" r="0.9"/><circle cx="23.5" cy="23.5" r="0.9"/></g><g fill="#f08a24"><circle cx="13.5" cy="13.5" r="2.1"/><circle cx="13.5" cy="18.5" r="2.1"/><circle cx="18.5" cy="13.5" r="2.1"/><circle cx="18.5" cy="18.5" r="2.1"/></g></svg><span>Rayen Dhahri</span></a>
+    <nav aria-label="Primary">
       <ul class="nav-links">
         <li><a href="../index.html">Home</a></li>
+        <li><a href="../publications.html">Publications</a></li>
         <li><a href="../about.html">About</a></li>
         <li><a href="../projects.html">Projects</a></li>
-        <li><a href="../publications.html">Research</a></li>
-        <li><a href="../blog.html">Notes</a></li>
+        <li><a href="../blog.html" aria-current="page">Notes</a></li>
         <li><a href="../cv.html">CV</a></li>
       </ul>
-      <div class="nav-right">
-        <button class="theme-toggle" type="button" aria-label="Switch between dark and light mode">
-          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </button>
-        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
-      </div>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch between dark and light mode"><svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="icon-btn nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
-  </nav>
+  </div>
+</header>
 
-
-
-  <main class="main-content" id="main">
-    <article>
-      <header class="post-header">
-        <div class="container">
-          <p class="post-meta">
-            <span>{{POST_DATE, e.g. Mar 15, 2026}}</span> &nbsp;·&nbsp;
-            <span>{{tag-1, tag-2}}</span>
-          </p>
-          <h1 class="post-title">{{POST_TITLE}}</h1>
-          <p class="section-subtitle" style="text-align:center; margin: 0 auto;">{{POST_SUBTITLE — one line}}</p>
-          <div class="anime-line" style="margin: 1.5rem auto;"></div>
-        </div>
-      </header>
-
-      <div class="container">
-        <div class="post-content">
-          <p>{{Opening paragraph — hook the reader with the problem or result.}}</p>
-
-          <h2>{{Section heading}}</h2>
-          <p>{{Body text. Use <code>inline code</code> for identifiers.}}</p>
-
-          <pre><code>{{# code blocks look like this
-def example():
-    return "hello"}}</code></pre>
-
-          <blockquote>
-            {{Optional pull quote or key takeaway.}}
-          </blockquote>
-
-          <h2>{{Another section}}</h2>
-          <ul>
-            <li>{{Bullet point}}</li>
-            <li>{{Bullet point}}</li>
-          </ul>
-
-          <p>{{Closing paragraph — summary and what's next.}}</p>
-
-          <p>— Rayen</p>
-        </div>
-
-        <div class="post-footer-nav">
-          <a href="../blog.html" class="btn btn-outline btn-sm">← All Posts</a>
-          <a href="../feed.xml" class="btn btn-outline btn-sm">Subscribe via RSS</a>
-        </div>
-      </div>
-    </article>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <p class="footer-text">© 2026 Rayen Dhahri · Machine Learning Research Scientist · Munich</p>
-        <div class="footer-links">
-          <a href="https://github.com/Heatdh" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://linkedin.com/in/rayen-dh" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="mailto:rayendhahri@gmail.com">Email</a>
-          <a href="../feed.xml">RSS</a>
-        </div>
-      </div>
+<main id="main">
+<article>
+  <header class="post-head">
+    <div class="wrap">
+      <p class="label"><time datetime="{{POST_DATE_ISO}}">{{POST_DATE}}</time> · {{POST_TAGS}}</p>
+      <h1>{{POST_TITLE}}</h1>
+      <p class="lede">{{POST_SUBTITLE}}</p>
     </div>
-  </footer>
-  <script src="../js/main.js"></script>
+  </header>
+  <div class="post-body">
+    <div class="wrap">
+      <div class="prose">
+        <p>Opening paragraph.</p>
+        <h2>Section heading</h2>
+        <p>Body text. Use <code>&lt;ul&gt;</code>, <code>&lt;blockquote&gt;</code> and <code>&lt;h2&gt;</code> as needed.</p>
+      </div>
+      <nav class="post-nav" aria-label="Post navigation"><a class="chip" href="../blog.html">← All notes</a><a class="chip" href="../feed.xml">Subscribe via RSS</a></nav>
+    </div>
+  </div>
+</article>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>© 2026 Rayen Dhahri · Munich</p>
+    <nav aria-label="Elsewhere"><a href="https://scholar.google.com/scholar?q=Rayen+Dhahri" target="_blank" rel="noopener">Scholar</a><a href="https://github.com/Heatdh" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/rayen-dh" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:rayendhahri@gmail.com">Email</a><a href="../feed.xml">RSS</a></nav>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
 </body>
 </html>

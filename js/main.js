@@ -1,7 +1,7 @@
-/* Shared navigation, themes, archive filters, and printable CV. */
+/* Shared navigation, themes, archive filters, BibTeX copy, and printable CV. */
 document.addEventListener('DOMContentLoaded', () => {
   const themeToggle = document.querySelector('.theme-toggle');
-  const colors = { light: '#fffaf1', dark: '#102521' };
+  const colors = { light: '#ffffff', dark: '#0b0e13' };
   function syncTheme() {
     const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
     const meta = document.querySelector('meta[name="theme-color"]');
@@ -41,19 +41,31 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   const filters = document.querySelectorAll('.filter-btn');
-  const cards = document.querySelectorAll('.glass-card[data-category]');
+  const items = document.querySelectorAll('[data-category]');
   filters.forEach(button => {
-    button.setAttribute('aria-pressed', String(button.classList.contains('active')));
     button.addEventListener('click', () => {
-      filters.forEach(filter => {
-        filter.classList.toggle('active', filter === button);
-        filter.setAttribute('aria-pressed', String(filter === button));
-      });
-      cards.forEach(card => {
-        card.hidden = button.dataset.filter !== 'all' && card.dataset.category !== button.dataset.filter;
+      filters.forEach(filter => filter.setAttribute('aria-pressed', String(filter === button)));
+      items.forEach(item => {
+        item.hidden = button.dataset.filter !== 'all' && item.dataset.category !== button.dataset.filter;
       });
     });
   });
+
+  document.querySelectorAll('.bibtex').forEach(block => {
+    const button = block.querySelector('button');
+    const source = block.querySelector('pre');
+    if (!button || !source) return;
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(source.textContent.trim());
+        button.textContent = 'Copied';
+      } catch (_) {
+        button.textContent = 'Select & copy';
+      }
+      setTimeout(() => { button.textContent = 'Copy'; }, 1600);
+    });
+  });
+
   const printButton = document.getElementById('print-cv');
   if (printButton) printButton.addEventListener('click', () => window.print());
 });
