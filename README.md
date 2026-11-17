@@ -18,6 +18,7 @@ css/site.css        The single stylesheet: tokens, layouts, light/dark, print
 js/main.js          Themes, mobile navigation, filters, BibTeX copy, CV printing
 feed.xml            RSS feed
 sitemap.xml         Search-engine sitemap
+llms.txt            Plain-text summary for AI assistants: papers, status, links
 ```
 
 ## Local preview
@@ -30,6 +31,7 @@ From the repository directory, run `python -m http.server 8000 --bind 127.0.0.1`
 - Use exact author lists, years, and venue distinctions. Quant-Trim is a EurIPS 2025 **workshop** paper.
 - The PhysDNet emergency-response image is an application illustration. Its caption distinguishes that potential application from reported benchmark results.
 - Quant-Trim and SpaM use original Figure 1 images extracted from the supplied public papers. All three featured papers have directly accessible PDF files.
+- PhysDNet is published (NeurIPS 2026, arXiv:2611.10376). Keep its status explicit in the entry, the news list, the ScholarlyArticle JSON-LD on `publications.html` and `llms.txt`, and keep under-review news clearly separate from it.
 - Each publication entry carries a copyable BibTeX block. The PhysDNet PDF is the NeurIPS 2026 camera-ready; code lives at github.com/Heatdh/PhysDnet.
 - Keep anonymous and unpublished submissions out of the repository, including PDFs, figures, titles, method names, distinctive results, and source notes. The site may name the venues where work is under review (currently ICLR, CVPR and AAMAS 2027) but nothing that identifies a submission.
 

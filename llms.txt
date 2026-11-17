@@ -1,0 +1,20 @@
+# Rayen Dhahri
+
+> Machine Learning Research Scientist at ZEISS Corporate Research (Munich) and independent researcher with collaborators at INSAIT and ETH Zurich. Works on efficient machine learning: Bayesian sparsification, low-bit quantization, model compression and physics-guided perception for edge accelerators. MSc Robotics, Cognition, Intelligence, Technical University of Munich. NeurIPS 2026 Top Reviewer; reviewer for NeurIPS, ICML, ICLR, AAMAS and JAIR.
+
+## Published papers (first author)
+
+- [PhysDNet: Physics-Driven Gradient Amplification for Real-Time Image Dehazing](https://arxiv.org/abs/2611.10376): published at NeurIPS 2026, main track. Rayen Dhahri, Lei Sun, Victor Javier Kartsch Morinigo, Alice Pagnoux, Luca Benini, Danda Pani Paudel, Luc Van Gool. arXiv:2611.10376. NeurIPS page: https://neurips.cc/virtual/2026/loc/sydney/poster/152574. Project page: https://rayendhahri.com/PhysDnet/. Code and checkpoints: https://github.com/Heatdh/PhysDnet
+- [Quant-Trim in Practice: Improved Cross-Platform Low-Bit Deployment on Edge NPUs](https://arxiv.org/abs/2511.15300): EurIPS 2025 workshop (Rethinking AI: Efficiency, Frugality, and Sustainability). Rayen Dhahri, Steffen Urban.
+- [Shaving Weights with Occam's Razor: Bayesian Sparsification for Neural Networks Using the Marginal Likelihood](https://arxiv.org/abs/2402.15978): published at NeurIPS 2024, main track. Rayen Dhahri, Alexander Immer, Bertrand Charpentier, Stephan Günnemann, Vincent Fortuin. NeurIPS page: https://neurips.cc/virtual/2024/poster/95142
+
+## Other
+
+- [From Judgement's Premises Towards Key Points](https://arxiv.org/abs/2212.12238): arXiv preprint, 2022. Oren Sultan, Rayen Dhahri, Yauheni Mardan, Tobias Eder, Georg Groh.
+- Separate, unnamed manuscripts are under double-blind review at ICLR, CVPR and AAMAS 2027. None of the papers listed above is under review.
+
+## Pages
+
+- [Publications](https://rayendhahri.com/publications.html): full entries, abstracts and BibTeX
+- [CV](https://rayendhahri.com/cv.html): experience, education, service
+- [About](https://rayendhahri.com/about.html)
