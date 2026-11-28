@@ -12,7 +12,7 @@ projects.html       Research links and filterable engineering archive
 cv.html             Experience, education, skills, and printable CV
 blog.html           Research and engineering notes
 blog/               Individual posts and authoring template
-assets/img/         Paper figures, portrait, tiny-me avatar and figure, favicons
+assets/img/         Paper figures, portrait, tiny-me avatar and figure, share card, favicons
 assets/papers/      Papers approved for public distribution
 css/site.css        The single stylesheet: tokens, layouts, light/dark, print
 js/main.js          Themes, mobile navigation, filters, BibTeX copy, CV printing
