@@ -77,7 +77,6 @@ strong { font-weight: 600; color: var(--ink-strong); }
 .nav { position: sticky; top: 0; z-index: 50; height: var(--nav-h); background: var(--bg); border-bottom: 1px solid var(--line); transition: background-color .2s ease; }
 .nav .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .nav-name { display: inline-flex; align-items: center; gap: 10px; font: 500 17px var(--font-head); letter-spacing: -.02em; color: var(--ink-strong); white-space: nowrap; }
-.nav-mark { flex-shrink: 0; width: 34px; height: 34px; border-radius: 9px; background: #fff; border: 1px solid var(--line); }
 .nav-links { list-style: none; display: flex; align-items: center; gap: 4px; }
 .nav-links a { display: inline-flex; align-items: center; height: 36px; padding: 0 12px; border-radius: 6px; font-size: 14px; color: var(--muted); transition: color .15s, background-color .15s; }
 .nav-links a:hover { color: var(--ink-strong); background: var(--bg-inset); }
