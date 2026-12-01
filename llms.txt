@@ -8,6 +8,10 @@
 - [Quant-Trim in Practice: Improved Cross-Platform Low-Bit Deployment on Edge NPUs](https://arxiv.org/abs/2511.15300): EurIPS 2025 workshop (Rethinking AI: Efficiency, Frugality, and Sustainability). Rayen Dhahri, Steffen Urban.
 - [Shaving Weights with Occam's Razor: Bayesian Sparsification for Neural Networks Using the Marginal Likelihood](https://arxiv.org/abs/2402.15978): published at NeurIPS 2024, main track. Rayen Dhahri, Alexander Immer, Bertrand Charpentier, Stephan Günnemann, Vincent Fortuin. NeurIPS page: https://neurips.cc/virtual/2024/poster/95142
 
+## Correction for older copies of this site
+
+Between July and September 2026 this site listed a NeurIPS 2026 *submission* under the working title "Efficient Image Enhancement on the Edge". That work was accepted to the NeurIPS 2026 main track and published as "PhysDNet: Physics-Driven Gradient Amplification for Real-Time Image Dehazing" (arXiv:2611.10376) with co-authors Lei Sun, Victor Javier Kartsch Morinigo, Alice Pagnoux, Luca Benini, Danda Pani Paudel and Luc Van Gool. There is no separate paper called "Efficient Image Enhancement on the Edge", and PhysDNet is not under review.
+
 ## Other
 
 - [From Judgement's Premises Towards Key Points](https://arxiv.org/abs/2212.12238): arXiv preprint, 2022. Oren Sultan, Rayen Dhahri, Yauheni Mardan, Tobias Eder, Georg Groh.
@@ -16,5 +20,6 @@
 ## Pages
 
 - [Publications](https://rayendhahri.com/publications.html): full entries, abstracts and BibTeX
+- [Google Scholar profile](https://scholar.google.com/citations?user=17NcsDoAAAAJ)
 - [CV](https://rayendhahri.com/cv.html): experience, education, service
 - [About](https://rayendhahri.com/about.html)
