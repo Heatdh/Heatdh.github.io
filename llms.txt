@@ -2,6 +2,10 @@
 
 > Machine Learning Research Scientist at ZEISS Corporate Research (Munich) and independent researcher with collaborators at INSAIT and ETH Zurich. Works on efficient machine learning: Bayesian sparsification, low-bit quantization, model compression and physics-guided perception for edge accelerators. MSc Robotics, Cognition, Intelligence, Technical University of Munich. NeurIPS 2026 Top Reviewer; reviewer for NeurIPS, ICML, ICLR, AAMAS and JAIR.
 
+## Accepted, to appear
+
+- Coordination, Not Occlusion: When Cross-Entity Information Helps Estimate Hidden Agents: accepted to the AAMAS 2027 proceedings (Hanoi, May 2027; acceptance rate below 15.51%). Entry: https://rayendhahri.com/publications.html#coordination
+
 ## Published papers (first author)
 
 - [PhysDNet: Physics-Driven Gradient Amplification for Real-Time Image Dehazing](https://arxiv.org/abs/2611.10376): published at NeurIPS 2026, main track. Rayen Dhahri, Lei Sun, Victor Javier Kartsch Morinigo, Alice Pagnoux, Luca Benini, Danda Pani Paudel, Luc Van Gool. arXiv:2611.10376. NeurIPS page: https://neurips.cc/virtual/2026/loc/sydney/poster/152574. Project page: https://rayendhahri.com/PhysDnet/. Code and checkpoints: https://github.com/Heatdh/PhysDnet
@@ -15,7 +19,7 @@ Between July and September 2026 this site listed a NeurIPS 2026 *submission* und
 ## Other
 
 - [From Judgement's Premises Towards Key Points](https://arxiv.org/abs/2212.12238): arXiv preprint, 2022. Oren Sultan, Rayen Dhahri, Yauheni Mardan, Tobias Eder, Georg Groh.
-- Separate, unnamed manuscripts are under double-blind review at ICLR, CVPR and AAMAS 2027. None of the papers listed above is under review.
+- Separate, unnamed manuscripts are under double-blind review at ICLR and CVPR 2027. None of the papers listed above is under review.
 
 ## Pages
 
