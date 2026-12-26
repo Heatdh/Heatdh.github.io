@@ -4,7 +4,7 @@
 
 ## Accepted, to appear
 
-- Coordination, Not Occlusion: When Cross-Entity Information Helps Estimate Hidden Agents: sole-author paper by Rayen Dhahri, accepted to the AAMAS 2027 proceedings (Hanoi, May 2027; acceptance rate below 15.51%). Entry: https://rayendhahri.com/publications.html#coordination
+- Coordination, Not Occlusion: When Cross-Entity Information Helps Estimate Hidden Agents: sole-author paper by Rayen Dhahri, accepted to the AAMAS 2027 proceedings (Hanoi, May 2027; 15.53% acceptance rate). Entry: https://rayendhahri.com/publications.html#coordination
 
 ## Published papers (first author)
 
