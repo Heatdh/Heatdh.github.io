@@ -32,7 +32,7 @@ From the repository directory, run `python -m http.server 8000 --bind 127.0.0.1`
 - The PhysDNet emergency-response image is an application illustration. Its caption distinguishes that potential application from reported benchmark results.
 - Quant-Trim and SpaM use original Figure 1 images extracted from the supplied public papers. All three featured papers have directly accessible PDF files.
 - PhysDNet is published (NeurIPS 2026, arXiv:2611.10376). Keep its status explicit in the entry, the news list, the ScholarlyArticle JSON-LD on `publications.html` and `llms.txt`, and keep under-review news clearly separate from it.
-- "Coordination, Not Occlusion" is accepted to the AAMAS 2027 proceedings. Add its author list, PDF link, BibTeX and JSON-LD when the camera-ready is public; do not host the anonymous submission PDF.
+- "Coordination, Not Occlusion" is a sole-author paper accepted to the AAMAS 2027 proceedings. Add its PDF link when the camera-ready is public; do not host the anonymous submission PDF.
 - Each publication entry carries a copyable BibTeX block. The PhysDNet PDF is the NeurIPS 2026 camera-ready; code lives at github.com/Heatdh/PhysDnet.
 - Keep anonymous and unpublished submissions out of the repository, including PDFs, figures, titles, method names, distinctive results, and source notes. The site may name the venues where work is under review (currently ICLR and CVPR 2027) but nothing that identifies a submission.
 
