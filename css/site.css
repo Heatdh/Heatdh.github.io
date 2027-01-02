@@ -151,6 +151,7 @@ strong { font-weight: 600; color: var(--ink-strong); }
 .pub-thumb img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; padding: 10px; }
 .pub-thumb-photo img { padding: 0; object-fit: cover; }
 .pub > div { min-width: 0; }
+.pub > div:only-child { grid-column: 2; } /* entries without a figure keep the text column */
 .pub-venue { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 .badge { display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 4px; font: 500 11px var(--font-mono); letter-spacing: .03em; color: var(--accent); background: var(--accent-soft); }
 .badge-plain { color: var(--muted); background: var(--bg-inset); }
@@ -189,9 +190,6 @@ strong { font-weight: 600; color: var(--ink-strong); }
 .bibtex pre { margin: 0; padding: 16px 18px; overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--bg-inset); font: 12.5px/1.7 var(--font-mono); color: var(--ink); white-space: pre; }
 .bibtex .chip { position: absolute; top: 10px; right: 10px; height: 26px; }
 
-.teaser { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 28px; font-size: 15px; color: var(--muted); }
-.teaser b { font-weight: 500; color: var(--ink-strong); }
-.teaser .more-link { margin-left: auto; }
 
 .pubs-year { margin-top: 64px; }
 .pubs-year:first-child { margin-top: 0; }
@@ -333,6 +331,7 @@ strong { font-weight: 600; color: var(--ink-strong); }
   .facts > div:nth-child(n+3) { border-top: 1px solid var(--line); }
   .hero-grid { grid-template-columns: minmax(0, 1fr) 220px; gap: 40px; }
   .pub { grid-template-columns: 1fr; gap: 24px; }
+  .pub > div:only-child { grid-column: 1; }
   .pub-thumb { max-width: 420px; }
   .results { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .results > div:nth-child(3) { border-left: 0; }

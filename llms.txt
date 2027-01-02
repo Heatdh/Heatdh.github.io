@@ -2,7 +2,7 @@
 
 > Machine Learning Research Scientist at ZEISS Corporate Research (Munich) and independent researcher with collaborators at INSAIT and ETH Zurich. Works on efficient machine learning: Bayesian sparsification, low-bit quantization, model compression and physics-guided perception for edge accelerators. MSc Robotics, Cognition, Intelligence, Technical University of Munich. NeurIPS 2026 Top Reviewer; reviewer for NeurIPS, ICML, ICLR, AAMAS and JAIR.
 
-## Accepted, to appear
+## Accepted papers
 
 - Coordination, Not Occlusion: When Cross-Entity Information Helps Estimate Hidden Agents: sole-author paper by Rayen Dhahri, accepted to the AAMAS 2027 proceedings (Hanoi, May 2027; 15.53% acceptance rate). Entry: https://rayendhahri.com/publications.html#coordination
 
@@ -19,7 +19,6 @@ Between July and September 2026 this site listed a NeurIPS 2026 *submission* und
 ## Other
 
 - [From Judgement's Premises Towards Key Points](https://arxiv.org/abs/2212.12238): arXiv preprint, 2022. Oren Sultan, Rayen Dhahri, Yauheni Mardan, Tobias Eder, Georg Groh.
-- Separate, unnamed manuscripts are under double-blind review at ICLR and CVPR 2027. None of the papers listed above is under review.
 
 ## Pages
 
